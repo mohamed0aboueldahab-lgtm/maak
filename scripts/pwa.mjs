@@ -8,9 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST = path.resolve(process.cwd(), 'dist');
-// بادئة النشر: تبقى فارغة للنشر على جذر النطاق، وتُضبط عند النشر داخل مجلد فرعي
-// (مثل GitHub Pages: MAAK_BASE=/maak npm run build:web).
-const BASE = (process.env.MAAK_BASE || '').replace(/\/$/, '');
+const BASE = (process.env.MAAK_BASE ?? '').replace(/\/$/, '');
 const indexPath = path.join(DIST, 'index.html');
 
 if (!fs.existsSync(indexPath)) {
@@ -40,8 +38,7 @@ const MANIFEST = {
 
 const SERVICE_WORKER = `/* «معاك» — خدمة العمل دون إنترنت */
 const CACHE = 'maak-v1';
-const BASE = ${JSON.stringify(BASE)};
-const SHELL = [BASE + '/', BASE + '/index.html', BASE + '/manifest.webmanifest', BASE + '/pwa-192.png', BASE + '/pwa-512.png'];
+const SHELL = ['${BASE}/', '${BASE}/index.html', '${BASE}/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -71,14 +68,10 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(BASE + '/index.html', copy));
+          caches.open(CACHE).then((cache) => cache.put('/index.html', copy));
           return response;
         })
-        .catch(() =>
-          caches
-            .match(BASE + '/index.html')
-            .then((cached) => cached || caches.match(BASE + '/')),
-        ),
+        .catch(() => caches.match('${BASE}/index.html').then((cached) => cached || caches.match('/'))),
     );
     return;
   }

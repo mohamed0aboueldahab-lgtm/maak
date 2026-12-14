@@ -9,8 +9,8 @@ import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
-import { rateValue, stopSpeaking } from '../src/lib/speech';
-import { speak } from '../src/lib/speech';
+import { rateValue } from '../src/settings/SettingsContext';
+import { say, stopVoice } from '../src/lib/voice';
 
 const OPTIONS: { value: 'normal' | 'large' | 'xlarge'; label: string }[] = [
   { value: 'normal', label: 'عادي' },
@@ -103,7 +103,7 @@ export default function SettingsScreen() {
             variant="soft"
             size="md"
             onPress={() =>
-              speak('هذه سرعة القراءة المختارة في الإعدادات', {
+              say('هذه سرعة القراءة المختارة في الإعدادات', {
                 rate: rateValue(settings.speechRate),
               })
             }
@@ -130,7 +130,7 @@ function Choice({ label, selected, onPress }: { label: string; selected: boolean
       accessibilityRole="radio"
       accessibilityState={{ checked: selected }}
       onPress={() => {
-        stopSpeaking();
+        stopVoice();
         onPress();
       }}
       style={({ pressed }) => [

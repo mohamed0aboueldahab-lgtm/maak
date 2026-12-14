@@ -1,14 +1,16 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { Platform, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import React, { useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 
 import { AppText } from '../src/components/AppText';
 import { Button } from '../src/components/Button';
 import { FullscreenMessage } from '../src/components/FullscreenMessage';
 import { Screen, Section } from '../src/components/layout';
-import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { QUICK_MESSAGES } from '../src/data/phrases';
-import { detectLanguage, languageLabel, loadVoices, speak, stopSpeaking, VoiceInfo, voicesForLanguage } from '../src/lib/speech';
+import { PHRASE_AUDIO_COUNT } from '../src/data/phraseAudio';
+import { WORD_AUDIO_COUNT } from '../src/data/wordAudio';
+import { detectLanguage, languageLabel } from '../src/lib/speech';
+import { isBundledPhrase, say, stopVoice } from '../src/lib/voice';
 import { rateValue, useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
 
@@ -17,39 +19,21 @@ export default function SpeakScreen() {
   const { settings, update } = useSettings();
   const [text, setText] = useState('');
   const [speaking, setSpeaking] = useState(false);
-  const [voices, setVoices] = useState<VoiceInfo[]>([]);
-  const [voicesLoaded, setVoicesLoaded] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
 
-  useEffect(() => {
-    let alive = true;
-    loadVoices().then((list) => {
-      if (!alive) return;
-      setVoices(list);
-      setVoicesLoaded(true);
-    });
-    return () => {
-      alive = false;
-      stopSpeaking();
-    };
-  }, []);
-
   const language = useMemo(() => detectLanguage(text), [text]);
-  const matchingVoices = useMemo(() => voicesForLanguage(voices, language), [voices, language]);
-  const hasVoiceForLanguage = matchingVoices.length > 0;
+  const bundled = isBundledPhrase(text);
 
   const handleSpeak = () => {
     if (speaking) {
-      stopSpeaking();
+      stopVoice();
       setSpeaking(false);
       return;
     }
     setSpeaking(true);
-    speak(text, {
+    say(text, {
       rate: rateValue(settings.speechRate),
-      language,
       onDone: () => setSpeaking(false),
-      onError: () => setSpeaking(false),
     }).then((started) => {
       if (!started) setSpeaking(false);
     });
@@ -129,7 +113,7 @@ export default function SpeakScreen() {
             size="xl"
             disabled={!text.trim()}
             onPress={() => {
-              stopSpeaking();
+              stopVoice();
               setSpeaking(false);
               setFullscreen(true);
             }}
@@ -141,7 +125,7 @@ export default function SpeakScreen() {
             size="xl"
             disabled={!text}
             onPress={() => {
-              stopSpeaking();
+              stopVoice();
               setSpeaking(false);
               setText('');
             }}
@@ -152,11 +136,11 @@ export default function SpeakScreen() {
           <AppText size={14} color={theme.colors.mutedForeground}>
             لغة النص: {languageLabel(language)}
           </AppText>
-          {matchingVoices.length > 1 ? (
-            <AppText size={14} color={theme.colors.mutedForeground}>
-              الأصوات المتاحة لهذه اللغة: {matchingVoices.length}
-            </AppText>
-          ) : null}
+          <AppText size={14} color={theme.colors.mutedForeground}>
+            {bundled
+              ? 'هذه العبارة لها تسجيل عربي كامل مضمّن داخل التطبيق.'
+              : 'النص الحر يُنطق من بنك كلمات عربي مضمّن داخل التطبيق، بلا إنترنت.'}
+          </AppText>
         </View>
 
         <View style={styles.rateRow}>
@@ -178,19 +162,13 @@ export default function SpeakScreen() {
         </View>
       </Section>
 
-      {voicesLoaded && !hasVoiceForLanguage && text.trim() ? (
-        <Notice tone="warning" title={`لا يوجد صوت ${languageLabel(language)} على هذا الجهاز`}>
-          <NoticeText>
-            {Platform.OS === 'web'
-              ? 'أضف اللغة من إعدادات الجهاز (اللغة / تحويل النص إلى كلام) ثم أعد فتح الصفحة. يمكنك الآن استخدام «اعرض بخط كبير».'
-              : 'أضف حزمة الصوت من إعدادات الجهاز ثم أعد فتح التطبيق. يمكنك الآن استخدام «اعرض بخط كبير».'}
-          </NoticeText>
-        </Notice>
-      ) : null}
-
-      {voicesLoaded && !voices.length ? (
-        <Notice title="جارٍ تحميل الأصوات… إن لم يظهر صوت فجهازك لا يحتوي أصواتًا مثبتة." />
-      ) : null}
+      <Section title="الصوت المضمّن">
+        <AppText size={15} color={theme.colors.mutedForeground} style={styles.paragraph}>
+          عبارات التطبيق ({PHRASE_AUDIO_COUNT} عبارة) لها تسجيل عربي كامل داخل التطبيق، والنص الحر يُنطق
+          من بنك كلمات عربي ({WORD_AUDIO_COUNT} كلمة) مضمّن معه. كل ذلك يعمل دون إنترنت، وعلى أي جهاز،
+          ودون أي اعتماد على صوت مثبّت في النظام.
+        </AppText>
+      </Section>
 
       <FullscreenMessage visible={fullscreen} text={text} onClose={() => setFullscreen(false)} />
     </Screen>
@@ -224,9 +202,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   metaRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 14,
+    gap: 6,
   },
   rateRow: {
     flexDirection: 'row',
@@ -236,5 +212,8 @@ const styles = StyleSheet.create({
     borderTopWidth: 1,
     borderTopColor: '#e6eef3',
     paddingTop: 12,
+  },
+  paragraph: {
+    lineHeight: 26,
   },
 });

@@ -1,16 +1,18 @@
 import React, { useEffect, useState } from 'react';
-import { Modal, Pressable, StyleSheet, View } from 'react-native';
+import { Modal, StyleSheet, View } from 'react-native';
 
 import { useSettings, rateValue } from '../settings/SettingsContext';
 import { useTheme } from '../theme/ThemeProvider';
 import { AppText } from './AppText';
 import { Button } from './Button';
 import { Icon } from './Icon';
-import { speak, stopSpeaking } from '../lib/speech';
+import { say, stopVoice } from '../lib/voice';
 
 /**
  * عرض رسالة بخط كبير جدًا على الشاشة كلها — أقوى فكرة في التطبيق:
  * يرفع المستخدم الهاتف أمام الشخص الآخر بلا كلام.
+ *
+ * الصوت هنا من ملفات عربية مضمّنة داخل التطبيق، فيعمل على أي جهاز.
  */
 export function FullscreenMessage({
   visible,
@@ -29,22 +31,21 @@ export function FullscreenMessage({
 
   useEffect(() => {
     if (!visible) {
-      stopSpeaking();
+      stopVoice();
       setSpeaking(false);
     }
   }, [visible]);
 
   const handleSpeak = () => {
     if (speaking) {
-      stopSpeaking();
+      stopVoice();
       setSpeaking(false);
       return;
     }
     setSpeaking(true);
-    speak(text, {
+    say(text, {
       rate: rateValue(settings.speechRate),
       onDone: () => setSpeaking(false),
-      onError: () => setSpeaking(false),
     }).then((started) => {
       if (!started) setSpeaking(false);
     });
@@ -77,6 +78,7 @@ export function FullscreenMessage({
             fullWidth
             onPress={handleSpeak}
           />
+
         </View>
       </View>
     </Modal>
@@ -103,5 +105,8 @@ const styles = StyleSheet.create({
   text: {
     lineHeight: 68,
   },
-  bottom: { padding: 20 },
+  bottom: { padding: 20, gap: 8 },
+  note: {
+    opacity: 0.8,
+  },
 });

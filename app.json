@@ -42,8 +42,8 @@
       "expo-router"
     ],
     "experiments": {
-      "typedRoutes": false,
-      "baseUrl": "/maak"
+      "baseUrl": "/maak",
+      "typedRoutes": false
     }
   }
 }

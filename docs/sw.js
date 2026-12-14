@@ -1,7 +1,6 @@
 /* «معاك» — خدمة العمل دون إنترنت */
 const CACHE = 'maak-v1';
-const BASE = "/maak";
-const SHELL = [BASE + '/', BASE + '/index.html', BASE + '/manifest.webmanifest', BASE + '/pwa-192.png', BASE + '/pwa-512.png'];
+const SHELL = ['/maak/', '/maak/index.html', '/maak/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -31,14 +30,10 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(BASE + '/index.html', copy));
+          caches.open(CACHE).then((cache) => cache.put('/index.html', copy));
           return response;
         })
-        .catch(() =>
-          caches
-            .match(BASE + '/index.html')
-            .then((cached) => cached || caches.match(BASE + '/')),
-        ),
+        .catch(() => caches.match('/maak/index.html').then((cached) => cached || caches.match('/'))),
     );
     return;
   }

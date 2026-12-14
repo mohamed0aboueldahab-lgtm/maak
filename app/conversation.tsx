@@ -7,7 +7,7 @@ import { Screen } from '../src/components/layout';
 import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { createRecognizer, isSecureContext, recognitionSupported, Recognizer } from '../src/lib/speechRecognition';
-import { detectLanguage, speak, stopSpeaking } from '../src/lib/speech';
+import { say, stopVoice } from '../src/lib/voice';
 import { rateValue, useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
 
@@ -32,7 +32,7 @@ export default function ConversationScreen() {
     setSupported(isSecureContext() && recognitionSupported());
     return () => {
       recognizerRef.current?.stop();
-      stopSpeaking();
+      stopVoice();
     };
   }, []);
 
@@ -69,7 +69,7 @@ export default function ConversationScreen() {
   const send = () => {
     if (!draft.trim()) return;
     addTurn('me', draft);
-    speak(draft, { rate: rateValue(settings.speechRate), language: detectLanguage(draft) });
+    say(draft, { rate: rateValue(settings.speechRate) });
     setDraft('');
   };
 
@@ -184,7 +184,7 @@ export default function ConversationScreen() {
             variant="outline"
             size="md"
             onPress={() => {
-              stopSpeaking();
+              stopVoice();
               setTurns([]);
             }}
           />
