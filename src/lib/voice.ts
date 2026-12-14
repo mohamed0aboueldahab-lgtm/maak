@@ -76,7 +76,14 @@ export async function say(
 /** يشغّل قائمة ملفات متتابعة (كلمة كلمة أو عبارة واحدة). */
 function playAssets(assets: number[], rate: number, onDone?: () => void): boolean {
   if (Platform.OS === 'web') {
-    const uris = assets.map((asset) => Image.resolveAssetSource(asset).uri);
+    // على الويب يُرجع require للملف الصوتي رابطًا نصيًا جاهزًا، بخلاف الجوال حيث
+    // يُرجع معرّف أصل يحتاج resolveAssetSource. بدون هذا السطر يفشل النطق على الويب:
+    // react-native-web لا يوفّر Image.resolveAssetSource.
+    const uris = assets.map((asset) => {
+      const value: unknown = asset;
+      if (typeof value === 'string') return value;
+      return Image.resolveAssetSource(asset).uri;
+    });
     let index = 0;
     let stopped = false;
     let audio: HTMLAudioElement | null = null;
