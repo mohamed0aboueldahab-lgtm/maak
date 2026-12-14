@@ -8,11 +8,13 @@ import { detectLanguage, loadVoices, pickVoice, speak as speakWithDevice, stopSp
 /**
  * النطق في التطبيق — كله مجاني ويعمل دون إنترنت.
  *
- * ١) عبارات التطبيق: ملف صوتي عربي كامل مضمّن (edge-tts وقت البناء).
- * ٢) النص الحر: بنك كلمات عربي مضمّن داخل التطبيق، تُنطق كلمة كلمة.
- * ٣) إن وُجد صوت نظام للغة النص، يُستخدم لأنه أنعم — لكنه إضافة لا اعتماد:
- *    غيابه لا يوقف النطق ولا يُظهر أي رسالة.
+ * ١) عبارات التطبيق: ملف صوتي كامل باللهجة المختارة، مضمّن داخل التطبيق.
+ * ٢) النص الحر: بنك كلمات عربي مضمّن، تُنطق كلمة كلمة.
+ * ٣) صوت النظام يُستخدم إن وُجد فقط لأنه أنعم — وهو إضافة لا اعتماد.
  */
+
+/** على الويب يُرجع require() للصوت رابطًا نصيًّا جاهزًا، وعلى الجوال معرّف أصل. */
+type AudioAsset = number | string;
 
 let current: { stop: () => void } | null = null;
 
@@ -36,92 +38,120 @@ export async function say(
   options: { rate?: number; dialect?: string; onDone?: () => void } = {},
 ): Promise<boolean> {
   const value = text.trim();
-  if (!value) return false;
+  if (!value) {
+    options.onDone?.();
+    return false;
+  }
   stopVoice();
   const rate = options.rate ?? 1;
 
-  const asset = audioForText(value, options.dialect ?? 'ar-EG') ?? audioForTextAnyDialect(value);
-  if (asset !== null) return playAssets([asset], rate, options.onDone);
-
-  const language = detectLanguage(value);
-
-  // صوت النظام، إن وُجد، أنعم من تركيب الكلمات — لكنه ليس شرطًا.
   try {
-    const voices = await loadVoices();
-    if (pickVoice(voices, language)) {
-      await speakWithDevice(value, {
-        rate,
-        language,
-        onDone: options.onDone,
-        onError: () => {
-          // لم يعمل صوت النظام: نكمل بالبنك المحلي بدل إظهار أي رسالة
-          const words = wordsForText(value).filter((word): word is number => word !== null);
-          if (words.length) playAssets(words, rate, options.onDone);
-          else options.onDone?.();
-        },
-      });
-      return true;
+    const asset = audioForText(value, options.dialect ?? 'ar-EG') ?? audioForTextAnyDialect(value);
+    if (asset !== null) return playAssets([asset as AudioAsset], rate, options.onDone);
+
+    const language = detectLanguage(value);
+
+    try {
+      const voices = await loadVoices();
+      if (pickVoice(voices, language)) {
+        await speakWithDevice(value, {
+          rate,
+          language,
+          onDone: options.onDone,
+          onError: () => {
+            const words = wordsForText(value).filter((word): word is number => word !== null);
+            if (words.length) playAssets(words, rate, options.onDone);
+            else options.onDone?.();
+          },
+        });
+        return true;
+      }
+    } catch {
+      // لا صوت نظام: نكمل بالبنك المحلي
     }
+
+    const words = wordsForText(value).filter((word): word is number => word !== null);
+    if (words.length) return playAssets(words, rate, options.onDone);
+
+    options.onDone?.();
+    return false;
   } catch {
-    // تجاهل: ننتقل إلى البنك المحلي
+    // أي فشل غير متوقع لا يترك الزر معلّقًا
+    options.onDone?.();
+    return false;
   }
-
-  const words = wordsForText(value).filter((word): word is number => word !== null);
-  if (words.length) return playAssets(words, rate, options.onDone);
-
-  options.onDone?.();
-  return false;
 }
 
-/** يشغّل قائمة ملفات متتابعة (كلمة كلمة أو عبارة واحدة). */
-function playAssets(assets: number[], rate: number, onDone?: () => void): boolean {
+/** يحوّل الأصل إلى رابط قابل للتشغيل على المنصة الحالية. */
+function assetUri(asset: AudioAsset): string | null {
+  if (typeof asset === 'string') return asset;
+  try {
+    const resolved = Image.resolveAssetSource(asset);
+    return resolved?.uri ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** يشغّل قائمة ملفات متتابعة (عبارة واحدة أو كلمة كلمة). */
+function playAssets(assets: AudioAsset[], rate: number, onDone?: () => void): boolean {
+  const finish = () => {
+    if (current?.stop === stop) current = null;
+    onDone?.();
+  };
+  const stop = () => {
+    stopped = true;
+  };
+
+  let stopped = false;
+
   if (Platform.OS === 'web') {
-    // على الويب يُرجع require للملف الصوتي رابطًا نصيًا جاهزًا، بخلاف الجوال حيث
-    // يُرجع معرّف أصل يحتاج resolveAssetSource. بدون هذا السطر يفشل النطق على الويب:
-    // react-native-web لا يوفّر Image.resolveAssetSource.
-    const uris = assets.map((asset) => {
-      const value: unknown = asset;
-      if (typeof value === 'string') return value;
-      return Image.resolveAssetSource(asset).uri;
-    });
+    const uris = assets.map(assetUri).filter((uri): uri is string => Boolean(uri));
+    if (uris.length === 0) {
+      onDone?.();
+      return false;
+    }
+
     let index = 0;
-    let stopped = false;
     let audio: HTMLAudioElement | null = null;
 
-    const stop = () => {
-      stopped = true;
-      if (audio) {
-        audio.pause();
-        audio.currentTime = 0;
-      }
+    current = {
+      stop: () => {
+        stopped = true;
+        if (audio) {
+          audio.pause();
+          audio.currentTime = 0;
+        }
+      },
     };
-    current = { stop };
 
     const next = () => {
       if (stopped) return;
       if (index >= uris.length) {
-        if (current?.stop === stop) current = null;
-        onDone?.();
+        finish();
         return;
       }
-      audio = new Audio(uris[index]);
-      index += 1;
-      audio.playbackRate = rate;
-      audio.onended = next;
-      audio.onerror = next;
-      audio.play().catch(next);
+      try {
+        audio = new Audio(uris[index]);
+        index += 1;
+        audio.playbackRate = rate;
+        audio.onended = next;
+        audio.onerror = next;
+        const played = audio.play();
+        if (played && typeof played.catch === 'function') played.catch(next);
+      } catch {
+        next();
+      }
     };
     next();
     return true;
   }
 
-  // الجوال: مشغّل واحد لكل ملف، بالتتابع
   let index = 0;
-  let stopped = false;
   let activePlayer: ReturnType<typeof createAudioPlayer> | null = null;
   let timer: ReturnType<typeof setInterval> | null = null;
 
-  const stop = () => {
+  const hardStop = () => {
     stopped = true;
     if (timer) clearInterval(timer);
     try {
@@ -131,18 +161,18 @@ function playAssets(assets: number[], rate: number, onDone?: () => void): boolea
       // تجاهل
     }
   };
-  current = { stop };
+  current = { stop: hardStop };
 
   const next = () => {
     if (stopped) return;
     if (index >= assets.length) {
-      if (current?.stop === stop) current = null;
-      onDone?.();
+      finish();
       return;
     }
     try {
-      activePlayer = createAudioPlayer(assets[index]);
+      const source = assets[index];
       index += 1;
+      activePlayer = createAudioPlayer(source as number);
       try {
         activePlayer.setPlaybackRate(rate);
       } catch {

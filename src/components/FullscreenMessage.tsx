@@ -47,9 +47,11 @@ export function FullscreenMessage({
       rate: rateValue(settings.speechRate),
       dialect: settings.dialect,
       onDone: () => setSpeaking(false),
-    }).then((started) => {
-      if (!started) setSpeaking(false);
-    });
+    })
+      .then((started) => {
+        if (!started) setSpeaking(false);
+      })
+      .catch(() => setSpeaking(false));
   };
 
   return (
