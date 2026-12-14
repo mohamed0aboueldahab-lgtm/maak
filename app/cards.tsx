@@ -9,11 +9,15 @@ import { Screen } from '../src/components/layout';
 import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { PHRASE_CATEGORIES, PhraseCard } from '../src/data/phrases';
+import { CARD_TEXTS } from '../src/data/dialects';
+import { useSettings } from '../src/settings/SettingsContext';
 import { cardsForCategory, CardState, EMPTY_CARD_STATE, loadCardState, saveCardState } from '../src/lib/cards';
 import { useTheme } from '../src/theme/ThemeProvider';
 
 export default function CardsScreen() {
   const theme = useTheme();
+  const { settings } = useSettings();
+  const dialectTexts = CARD_TEXTS[settings.dialect] ?? CARD_TEXTS['ar-EG'];
   const [state, setState] = useState<CardState>(EMPTY_CARD_STATE);
   const [categoryId, setCategoryId] = useState('daily');
   const [open, setOpen] = useState<PhraseCard | null>(null);
@@ -29,17 +33,33 @@ export default function CardsScreen() {
     saveCardState(next);
   }, []);
 
+  // ترتيب البطاقات الأصلية يطابق ترتيب نصوص اللهجة
+  const baseOrder = useMemo(() => PHRASE_CATEGORIES.flatMap((category) => category.cards), []);
+  const textFor = useCallback(
+    (card: PhraseCard) => {
+      const index = baseOrder.findIndex((item) => item.id === card.id);
+      if (index < 0) return card.text;
+      return dialectTexts[index] ?? card.text;
+    },
+    [baseOrder, dialectTexts],
+  );
+
   const favorites = useMemo(
-    () => PHRASE_CATEGORIES.flatMap((category) => category.cards).filter((card) => state.favorites.includes(card.id)),
-    [state.favorites],
+    () => baseOrder.filter((card) => state.favorites.includes(card.id)).map((card) => ({ ...card, text: textFor(card) })),
+    [state.favorites, baseOrder, textFor],
   );
 
   const showingFavorites = categoryId === 'favorites';
   const activeCategory = PHRASE_CATEGORIES.find((category) => category.id === categoryId);
   const tone = theme.tone(activeCategory?.tone ?? 'violet');
-  const cards = showingFavorites
-    ? favorites
-    : cardsForCategory(state, categoryId);
+  const cards = useMemo(
+    () =>
+      (showingFavorites ? favorites : cardsForCategory(state, categoryId)).map((card) => ({
+        ...card,
+        text: textFor(card),
+      })),
+    [showingFavorites, favorites, state, categoryId, textFor],
+  );
 
   const toggleFavorite = (id: string) => {
     const isFavorite = state.favorites.includes(id);

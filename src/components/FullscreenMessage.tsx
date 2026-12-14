@@ -45,6 +45,7 @@ export function FullscreenMessage({
     setSpeaking(true);
     say(text, {
       rate: rateValue(settings.speechRate),
+      dialect: settings.dialect,
       onDone: () => setSpeaking(false),
     }).then((started) => {
       if (!started) setSpeaking(false);

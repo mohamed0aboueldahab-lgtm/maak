@@ -8,6 +8,7 @@ import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { createRecognizer, isSecureContext, recognitionSupported, Recognizer } from '../src/lib/speechRecognition';
 import { say, stopVoice } from '../src/lib/voice';
+import { QUICK_TEXTS } from '../src/data/dialects';
 import { rateValue, useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
 
@@ -69,7 +70,7 @@ export default function ConversationScreen() {
   const send = () => {
     if (!draft.trim()) return;
     addTurn('me', draft);
-    say(draft, { rate: rateValue(settings.speechRate) });
+    say(draft, { rate: rateValue(settings.speechRate), dialect: settings.dialect });
     setDraft('');
   };
 
@@ -146,7 +147,7 @@ export default function ConversationScreen() {
           ]}
         />
         <View style={styles.quickRow}>
-          {['شكرًا لك', 'من فضلك تحدث ببطء', 'أنا ضعيف السمع'].map((phrase) => (
+          {(QUICK_TEXTS[settings.dialect] ?? QUICK_TEXTS['ar-EG']).slice(0, 3).map((phrase) => (
             <Button key={phrase} label={phrase} variant="outline" size="md" onPress={() => setDraft(phrase)} />
           ))}
         </View>

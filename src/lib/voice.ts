@@ -1,7 +1,7 @@
 import { createAudioPlayer } from 'expo-audio';
 import { Image, Platform } from 'react-native';
 
-import { audioForText } from '../data/phraseAudio';
+import { audioForText, audioForTextAnyDialect } from '../data/phraseAudio';
 import { wordsForText } from '../data/wordAudio';
 import { detectLanguage, loadVoices, pickVoice, speak as speakWithDevice, stopSpeaking } from './speech';
 
@@ -22,8 +22,8 @@ export function stopVoice(): void {
   stopSpeaking();
 }
 
-export function isBundledPhrase(text: string): boolean {
-  return audioForText(text) !== null;
+export function isBundledPhrase(text: string, dialect: string): boolean {
+  return audioForText(text, dialect) !== null || audioForTextAnyDialect(text) !== null;
 }
 
 export function hasLocalWords(text: string): boolean {
@@ -33,14 +33,14 @@ export function hasLocalWords(text: string): boolean {
 
 export async function say(
   text: string,
-  options: { rate?: number; onDone?: () => void } = {},
+  options: { rate?: number; dialect?: string; onDone?: () => void } = {},
 ): Promise<boolean> {
   const value = text.trim();
   if (!value) return false;
   stopVoice();
   const rate = options.rate ?? 1;
 
-  const asset = audioForText(value);
+  const asset = audioForText(value, options.dialect ?? 'ar-EG') ?? audioForTextAnyDialect(value);
   if (asset !== null) return playAssets([asset], rate, options.onDone);
 
   const language = detectLanguage(value);

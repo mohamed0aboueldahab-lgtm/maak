@@ -11,6 +11,7 @@ import { useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
 import { rateValue } from '../src/settings/SettingsContext';
 import { say, stopVoice } from '../src/lib/voice';
+import { DIALECTS, RATE_TEST_TEXT } from '../src/data/dialects';
 
 const OPTIONS: { value: 'normal' | 'large' | 'xlarge'; label: string }[] = [
   { value: 'normal', label: 'عادي' },
@@ -30,6 +31,30 @@ export default function SettingsScreen() {
         icon="settings"
         tone="sky"
       />
+
+      <Section title="لهجة البطاقات والصوت">
+        <AppText size={15} color={theme.colors.mutedForeground}>
+          كل لهجة لها نصوصها المكتوبة بلهجتها وصوت من نفس البلد. اختر لهجتك، وتُطبَّق على البطاقات
+          والرسائل السريعة.
+        </AppText>
+        <View style={styles.row}>
+          {DIALECTS.map((dialect) => (
+            <Choice
+              key={dialect.code}
+              label={dialect.label}
+              selected={settings.dialect === dialect.code}
+              onPress={() => update({ dialect: dialect.code })}
+            />
+          ))}
+        </View>
+        <Button
+          label="اسمع اللهجة المختارة"
+          icon="volume-2"
+          variant="soft"
+          size="md"
+          onPress={() => say(RATE_TEST_TEXT, { rate: rateValue(settings.speechRate), dialect: settings.dialect })}
+        />
+      </Section>
 
       <Section title="حجم الخط">
         <View style={styles.row}>
@@ -103,8 +128,9 @@ export default function SettingsScreen() {
             variant="soft"
             size="md"
             onPress={() =>
-              say('هذه سرعة القراءة المختارة في الإعدادات', {
+              say(RATE_TEST_TEXT, {
                 rate: rateValue(settings.speechRate),
+                dialect: settings.dialect,
               })
             }
           />

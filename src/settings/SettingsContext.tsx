@@ -3,11 +3,13 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { Platform } from 'react-native';
 
 import type { TextScale } from '../theme/tokens';
+import { DEFAULT_DIALECT, DialectCode, DIALECTS } from '../data/dialects';
 
 export type SpeechRate = 'slow' | 'normal';
 export type Contrast = 'normal' | 'high';
 
 export type Settings = {
+  dialect: DialectCode;
   textScale: TextScale;
   contrast: Contrast;
   vibration: boolean;
@@ -16,6 +18,7 @@ export type Settings = {
 };
 
 export const DEFAULT_SETTINGS: Settings = {
+  dialect: DEFAULT_DIALECT,
   textScale: 'large',
   contrast: 'normal',
   vibration: true,
@@ -27,7 +30,11 @@ export const SETTINGS_KEY = 'maak.settings.v1';
 
 function sanitize(raw: unknown): Settings {
   const value = (raw ?? {}) as Partial<Settings>;
+  const dialect = DIALECTS.some((item) => item.code === value.dialect)
+    ? (value.dialect as DialectCode)
+    : DEFAULT_DIALECT;
   return {
+    dialect,
     textScale:
       value.textScale === 'normal' || value.textScale === 'large' || value.textScale === 'xlarge'
         ? value.textScale

@@ -6,7 +6,7 @@ import { Button } from '../src/components/Button';
 import { FullscreenMessage } from '../src/components/FullscreenMessage';
 import { Screen, Section } from '../src/components/layout';
 import { PageHeader } from '../src/components/PageHeader';
-import { QUICK_MESSAGES } from '../src/data/phrases';
+import { QUICK_TEXTS } from '../src/data/dialects';
 import { PHRASE_AUDIO_COUNT } from '../src/data/phraseAudio';
 import { WORD_AUDIO_COUNT } from '../src/data/wordAudio';
 import { detectLanguage, languageLabel } from '../src/lib/speech';
@@ -22,7 +22,8 @@ export default function SpeakScreen() {
   const [fullscreen, setFullscreen] = useState(false);
 
   const language = useMemo(() => detectLanguage(text), [text]);
-  const bundled = isBundledPhrase(text);
+  const quickMessages = QUICK_TEXTS[settings.dialect] ?? QUICK_TEXTS['ar-EG'];
+  const bundled = isBundledPhrase(text, settings.dialect);
 
   const handleSpeak = () => {
     if (speaking) {
@@ -33,6 +34,7 @@ export default function SpeakScreen() {
     setSpeaking(true);
     say(text, {
       rate: rateValue(settings.speechRate),
+      dialect: settings.dialect,
       onDone: () => setSpeaking(false),
     }).then((started) => {
       if (!started) setSpeaking(false);
@@ -50,7 +52,7 @@ export default function SpeakScreen() {
 
       <Section title="رسائل سريعة">
         <View style={styles.quickGrid}>
-          {QUICK_MESSAGES.map((message) => (
+          {quickMessages.map((message) => (
             <Pressable
               key={message}
               onPress={() => setText(message)}
