@@ -1,0 +1,33 @@
+{
+  "name": "معاك – MA’AK",
+  "short_name": "معاك",
+  "description": "تطبيق عربي يساعد الصم وضعاف السمع على التواصل: تحويل الكلام إلى نص، الكتابة والقراءة بصوت، تنبيهات مرئية، بطاقات تواصل، وقاموس لغة الإشارة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/maak/",
+  "scope": "/maak/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5fbfe",
+  "theme_color": "#007374",
+  "icons": [
+    {
+      "src": "/maak/pwa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/maak/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/maak/pwa-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

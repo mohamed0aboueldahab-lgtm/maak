@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "معاك",
+    "slug": "maak",
+    "scheme": "maak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f5fbfe",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.maak.companion",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "يستخدم «معاك» الميكروفون لتحويل الكلام إلى نص ولمراقبة مستوى الصوت. لا يُسجَّل الصوت ولا يُرسَل إلى أي مكان.",
+        "NSSpeechRecognitionUsageDescription": "يستخدم «معاك» التعرف على الكلام لعرض ما يقوله الشخص الآخر مكتوبًا."
+      }
+    },
+    "android": {
+      "package": "app.maak.companion",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#007374"
+      },
+      "permissions": [
+        "RECORD_AUDIO",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "baseUrl": "/maak"
+    }
+  }
+}
