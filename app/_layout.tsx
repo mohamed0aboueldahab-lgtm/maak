@@ -10,6 +10,7 @@ import { AlertProvider } from '../src/alerts/AlertCenter';
 import { AppText } from '../src/components/AppText';
 import { Icon } from '../src/components/Icon';
 import { InstallPrompt } from '../src/components/InstallPrompt';
+import { OfflineNotice } from '../src/components/OfflineNotice';
 import { SettingsProvider } from '../src/settings/SettingsContext';
 import { ThemeProvider, useTheme } from '../src/theme/ThemeProvider';
 
@@ -112,6 +113,8 @@ function Shell() {
           }}
         />
       </View>
+
+      <OfflineNotice />
 
       <InstallPrompt />
 

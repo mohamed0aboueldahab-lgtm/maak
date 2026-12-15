@@ -93,7 +93,14 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) =>
+        // نُبقي كاش القاموس الذي نزّله المستخدم بنفسه (maak-media-*) ونحذف نسخ البناء القديمة فقط.
+        Promise.all(
+          keys
+            .filter((key) => key !== CACHE && !key.startsWith('maak-media'))
+            .map((key) => caches.delete(key)),
+        ),
+      )
       .then(() => self.clients.claim()),
   );
 });

@@ -156,7 +156,7 @@ export default function ConversationScreen() {
           <Notice title="مش هينطق الرسالة كاملة">
             <NoticeText>
               الكلمات دي مش في بنك الأصوات ومفيش صوت عربي على الجهاز: {unsupported.join('، ')}.
-              التطبيق ما نطقش الرسالة بدل ما ينطقها ناقصة.
+              عشان كده التطبيق ما نطقش الرسالة، بدل ما ينطقها ناقصة أو يغيّر كلامك.
             </NoticeText>
           </Notice>
         ) : null}

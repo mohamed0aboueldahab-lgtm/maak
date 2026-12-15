@@ -5,6 +5,7 @@ import { Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '../src/components/AppText';
 import { Button } from '../src/components/Button';
+import { DictionaryDownload } from '../src/components/DictionaryDownload';
 import { Icon } from '../src/components/Icon';
 import { Screen } from '../src/components/layout';
 import { Notice, NoticeText } from '../src/components/Notice';
@@ -50,6 +51,8 @@ export default function SignsScreen() {
         icon="hand"
         tone="mint"
       />
+
+      <DictionaryDownload />
 
       <View style={styles.tabs}>
         {SIGN_CATEGORIES.filter((category) => signsByCategory(category.id).length > 0).map((category) => {
