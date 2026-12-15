@@ -1,1172 +1,1563 @@
 {
- "ar-AE:0": {
-  "source": "lahajati"
- },
- "ar-AE:1": {
-  "source": "lahajati"
- },
- "ar-AE:10": {
-  "source": "lahajati"
- },
- "ar-AE:11": {
-  "source": "lahajati"
- },
- "ar-AE:12": {
-  "source": "lahajati"
- },
- "ar-AE:13": {
-  "source": "lahajati"
- },
- "ar-AE:14": {
-  "source": "lahajati"
- },
- "ar-AE:15": {
-  "source": "lahajati"
- },
- "ar-AE:16": {
-  "source": "lahajati"
- },
- "ar-AE:17": {
-  "source": "lahajati"
- },
- "ar-AE:18": {
-  "source": "lahajati"
- },
- "ar-AE:19": {
-  "source": "lahajati"
- },
- "ar-AE:2": {
-  "source": "lahajati"
- },
- "ar-AE:20": {
-  "source": "lahajati"
- },
- "ar-AE:21": {
-  "source": "lahajati"
- },
- "ar-AE:22": {
-  "source": "lahajati"
- },
- "ar-AE:23": {
-  "source": "lahajati"
- },
- "ar-AE:24": {
-  "source": "lahajati"
- },
- "ar-AE:25": {
-  "source": "lahajati"
- },
- "ar-AE:26": {
-  "source": "lahajati"
- },
- "ar-AE:27": {
-  "source": "lahajati"
- },
- "ar-AE:28": {
-  "source": "lahajati"
- },
- "ar-AE:29": {
-  "source": "lahajati"
- },
- "ar-AE:3": {
-  "source": "lahajati"
- },
- "ar-AE:30": {
-  "source": "lahajati"
- },
- "ar-AE:31": {
-  "source": "lahajati"
- },
- "ar-AE:32": {
-  "source": "lahajati"
- },
- "ar-AE:33": {
-  "source": "lahajati"
- },
- "ar-AE:34": {
-  "source": "lahajati"
- },
- "ar-AE:35": {
-  "source": "lahajati"
- },
- "ar-AE:36": {
-  "source": "lahajati"
- },
- "ar-AE:37": {
-  "source": "lahajati"
- },
- "ar-AE:38": {
-  "source": "lahajati"
- },
- "ar-AE:4": {
-  "source": "lahajati"
- },
- "ar-AE:5": {
-  "source": "lahajati"
- },
- "ar-AE:6": {
-  "source": "lahajati"
- },
- "ar-AE:7": {
-  "source": "lahajati"
- },
- "ar-AE:8": {
-  "source": "lahajati"
- },
- "ar-AE:9": {
-  "source": "lahajati"
- },
- "ar-DZ:0": {
-  "source": "lahajati"
- },
- "ar-DZ:1": {
-  "source": "lahajati"
- },
- "ar-DZ:10": {
-  "source": "lahajati"
- },
- "ar-DZ:11": {
-  "source": "lahajati"
- },
- "ar-DZ:12": {
-  "source": "lahajati"
- },
- "ar-DZ:13": {
-  "source": "lahajati"
- },
- "ar-DZ:14": {
-  "source": "lahajati"
- },
- "ar-DZ:15": {
-  "source": "lahajati"
- },
- "ar-DZ:16": {
-  "source": "lahajati"
- },
- "ar-DZ:17": {
-  "source": "lahajati"
- },
- "ar-DZ:18": {
-  "source": "lahajati"
- },
- "ar-DZ:19": {
-  "source": "lahajati"
- },
- "ar-DZ:2": {
-  "source": "lahajati"
- },
- "ar-DZ:20": {
-  "source": "lahajati"
- },
- "ar-DZ:21": {
-  "source": "lahajati"
- },
- "ar-DZ:22": {
-  "source": "lahajati"
- },
- "ar-DZ:23": {
-  "source": "lahajati"
- },
- "ar-DZ:24": {
-  "source": "lahajati"
- },
- "ar-DZ:25": {
-  "source": "lahajati"
- },
- "ar-DZ:26": {
-  "source": "lahajati"
- },
- "ar-DZ:27": {
-  "source": "lahajati"
- },
- "ar-DZ:28": {
-  "source": "lahajati"
- },
- "ar-DZ:29": {
-  "source": "lahajati"
- },
- "ar-DZ:3": {
-  "source": "lahajati"
- },
- "ar-DZ:30": {
-  "source": "lahajati"
- },
- "ar-DZ:31": {
-  "source": "lahajati"
- },
- "ar-DZ:32": {
-  "source": "lahajati"
- },
- "ar-DZ:33": {
-  "source": "lahajati"
- },
- "ar-DZ:34": {
-  "source": "lahajati"
- },
- "ar-DZ:35": {
-  "source": "lahajati"
- },
- "ar-DZ:36": {
-  "source": "lahajati"
- },
- "ar-DZ:37": {
-  "source": "lahajati"
- },
- "ar-DZ:38": {
-  "source": "lahajati"
- },
- "ar-DZ:4": {
-  "source": "lahajati"
- },
- "ar-DZ:5": {
-  "source": "lahajati"
- },
- "ar-DZ:6": {
-  "source": "lahajati"
- },
- "ar-DZ:7": {
-  "source": "lahajati"
- },
- "ar-DZ:8": {
-  "source": "lahajati"
- },
- "ar-DZ:9": {
-  "source": "lahajati"
- },
  "ar-EG:0": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:1": {
-  "source": "lahajati"
- },
- "ar-EG:10": {
-  "source": "lahajati"
- },
- "ar-EG:11": {
-  "source": "lahajati"
- },
- "ar-EG:12": {
-  "source": "lahajati"
- },
- "ar-EG:13": {
-  "source": "lahajati"
- },
- "ar-EG:14": {
-  "source": "lahajati"
- },
- "ar-EG:15": {
-  "source": "lahajati"
- },
- "ar-EG:16": {
-  "source": "lahajati"
- },
- "ar-EG:17": {
-  "source": "lahajati"
- },
- "ar-EG:18": {
-  "source": "lahajati"
- },
- "ar-EG:19": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:2": {
-  "source": "lahajati"
- },
- "ar-EG:20": {
-  "source": "lahajati"
- },
- "ar-EG:21": {
-  "source": "lahajati"
- },
- "ar-EG:22": {
-  "source": "lahajati"
- },
- "ar-EG:23": {
-  "source": "lahajati"
- },
- "ar-EG:24": {
-  "source": "lahajati"
- },
- "ar-EG:25": {
-  "source": "lahajati"
- },
- "ar-EG:26": {
-  "source": "lahajati"
- },
- "ar-EG:27": {
-  "source": "lahajati"
- },
- "ar-EG:28": {
-  "source": "lahajati"
- },
- "ar-EG:29": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:3": {
-  "source": "lahajati"
- },
- "ar-EG:30": {
-  "source": "lahajati"
- },
- "ar-EG:31": {
-  "source": "lahajati"
- },
- "ar-EG:32": {
-  "source": "lahajati"
- },
- "ar-EG:33": {
-  "source": "lahajati"
- },
- "ar-EG:34": {
-  "source": "lahajati"
- },
- "ar-EG:35": {
-  "source": "lahajati"
- },
- "ar-EG:36": {
-  "source": "lahajati"
- },
- "ar-EG:37": {
-  "source": "lahajati"
- },
- "ar-EG:38": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:4": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:5": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:6": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:7": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:8": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-EG:9": {
-  "source": "lahajati"
- },
- "ar-KW:0": {
-  "source": "lahajati"
- },
- "ar-KW:1": {
-  "source": "lahajati"
- },
- "ar-KW:10": {
-  "source": "lahajati"
- },
- "ar-KW:11": {
-  "source": "lahajati"
- },
- "ar-KW:12": {
-  "source": "lahajati"
- },
- "ar-KW:13": {
-  "source": "lahajati"
- },
- "ar-KW:14": {
-  "source": "lahajati"
- },
- "ar-KW:15": {
-  "source": "lahajati"
- },
- "ar-KW:16": {
-  "source": "lahajati"
- },
- "ar-KW:17": {
-  "source": "lahajati"
- },
- "ar-KW:18": {
-  "source": "lahajati"
- },
- "ar-KW:19": {
-  "source": "lahajati"
- },
- "ar-KW:2": {
-  "source": "lahajati"
- },
- "ar-KW:20": {
-  "source": "lahajati"
- },
- "ar-KW:21": {
-  "source": "lahajati"
- },
- "ar-KW:22": {
-  "source": "lahajati"
- },
- "ar-KW:23": {
-  "source": "lahajati"
- },
- "ar-KW:24": {
-  "source": "lahajati"
- },
- "ar-KW:25": {
-  "source": "lahajati"
- },
- "ar-KW:26": {
-  "source": "lahajati"
- },
- "ar-KW:27": {
-  "source": "lahajati"
- },
- "ar-KW:28": {
-  "source": "lahajati"
- },
- "ar-KW:29": {
-  "source": "lahajati"
- },
- "ar-KW:3": {
-  "source": "lahajati"
- },
- "ar-KW:30": {
-  "source": "lahajati"
- },
- "ar-KW:31": {
-  "source": "lahajati"
- },
- "ar-KW:32": {
-  "source": "lahajati"
- },
- "ar-KW:33": {
-  "source": "lahajati"
- },
- "ar-KW:34": {
-  "source": "lahajati"
- },
- "ar-KW:35": {
-  "source": "lahajati"
- },
- "ar-KW:36": {
-  "source": "lahajati"
- },
- "ar-KW:37": {
-  "source": "lahajati"
- },
- "ar-KW:38": {
-  "source": "lahajati"
- },
- "ar-KW:4": {
-  "source": "lahajati"
- },
- "ar-KW:5": {
-  "source": "lahajati"
- },
- "ar-KW:6": {
-  "source": "lahajati"
- },
- "ar-KW:7": {
-  "source": "lahajati"
- },
- "ar-KW:8": {
-  "source": "lahajati"
- },
- "ar-KW:9": {
-  "source": "lahajati"
- },
- "ar-MA:0": {
-  "source": "lahajati"
- },
- "ar-MA:1": {
-  "source": "lahajati"
- },
- "ar-MA:10": {
-  "source": "lahajati"
- },
- "ar-MA:11": {
-  "source": "lahajati"
- },
- "ar-MA:12": {
-  "source": "lahajati"
- },
- "ar-MA:13": {
-  "source": "lahajati"
- },
- "ar-MA:14": {
-  "source": "lahajati"
- },
- "ar-MA:15": {
-  "source": "lahajati"
- },
- "ar-MA:16": {
-  "source": "lahajati"
- },
- "ar-MA:17": {
-  "source": "lahajati"
- },
- "ar-MA:18": {
-  "source": "lahajati"
- },
- "ar-MA:19": {
-  "source": "lahajati"
- },
- "ar-MA:2": {
-  "source": "lahajati"
- },
- "ar-MA:20": {
-  "source": "lahajati"
- },
- "ar-MA:21": {
-  "source": "lahajati"
- },
- "ar-MA:22": {
-  "source": "lahajati"
- },
- "ar-MA:23": {
-  "source": "lahajati"
- },
- "ar-MA:24": {
-  "source": "lahajati"
- },
- "ar-MA:25": {
-  "source": "lahajati"
- },
- "ar-MA:26": {
-  "source": "lahajati"
- },
- "ar-MA:27": {
-  "source": "lahajati"
- },
- "ar-MA:28": {
-  "source": "lahajati"
- },
- "ar-MA:29": {
-  "source": "lahajati"
- },
- "ar-MA:3": {
-  "source": "lahajati"
- },
- "ar-MA:30": {
-  "source": "lahajati"
- },
- "ar-MA:31": {
-  "source": "lahajati"
- },
- "ar-MA:32": {
-  "source": "lahajati"
- },
- "ar-MA:33": {
-  "source": "lahajati"
- },
- "ar-MA:34": {
-  "source": "lahajati"
- },
- "ar-MA:35": {
-  "source": "lahajati"
- },
- "ar-MA:36": {
-  "source": "lahajati"
- },
- "ar-MA:37": {
-  "source": "lahajati"
- },
- "ar-MA:38": {
-  "source": "lahajati"
- },
- "ar-MA:4": {
-  "source": "lahajati"
- },
- "ar-MA:5": {
-  "source": "lahajati"
- },
- "ar-MA:6": {
-  "source": "lahajati"
- },
- "ar-MA:7": {
-  "source": "lahajati"
- },
- "ar-MA:8": {
-  "source": "lahajati"
- },
- "ar-MA:9": {
-  "source": "lahajati"
- },
- "ar-OM:0": {
-  "source": "lahajati"
- },
- "ar-OM:1": {
-  "source": "lahajati"
- },
- "ar-OM:10": {
-  "source": "lahajati"
- },
- "ar-OM:11": {
-  "source": "lahajati"
- },
- "ar-OM:12": {
-  "source": "lahajati"
- },
- "ar-OM:13": {
-  "source": "lahajati"
- },
- "ar-OM:14": {
-  "source": "lahajati"
- },
- "ar-OM:15": {
-  "source": "lahajati"
- },
- "ar-OM:16": {
-  "source": "lahajati"
- },
- "ar-OM:17": {
-  "source": "lahajati"
- },
- "ar-OM:18": {
-  "source": "lahajati"
- },
- "ar-OM:19": {
-  "source": "lahajati"
- },
- "ar-OM:2": {
-  "source": "lahajati"
- },
- "ar-OM:20": {
-  "source": "lahajati"
- },
- "ar-OM:21": {
-  "source": "lahajati"
- },
- "ar-OM:22": {
-  "source": "lahajati"
- },
- "ar-OM:23": {
-  "source": "lahajati"
- },
- "ar-OM:24": {
-  "source": "lahajati"
- },
- "ar-OM:25": {
-  "source": "lahajati"
- },
- "ar-OM:26": {
-  "source": "lahajati"
- },
- "ar-OM:27": {
-  "source": "lahajati"
- },
- "ar-OM:28": {
-  "source": "lahajati"
- },
- "ar-OM:29": {
-  "source": "lahajati"
- },
- "ar-OM:3": {
-  "source": "lahajati"
- },
- "ar-OM:30": {
-  "source": "lahajati"
- },
- "ar-OM:31": {
-  "source": "lahajati"
- },
- "ar-OM:32": {
-  "source": "lahajati"
- },
- "ar-OM:33": {
-  "source": "lahajati"
- },
- "ar-OM:34": {
-  "source": "lahajati"
- },
- "ar-OM:35": {
-  "source": "lahajati"
- },
- "ar-OM:36": {
-  "source": "lahajati"
- },
- "ar-OM:37": {
-  "source": "lahajati"
- },
- "ar-OM:38": {
-  "source": "lahajati"
- },
- "ar-OM:4": {
-  "source": "lahajati"
- },
- "ar-OM:5": {
-  "source": "lahajati"
- },
- "ar-OM:6": {
-  "source": "lahajati"
- },
- "ar-OM:7": {
-  "source": "lahajati"
- },
- "ar-OM:8": {
-  "source": "lahajati"
- },
- "ar-OM:9": {
-  "source": "lahajati"
- },
- "ar-QA:0": {
-  "source": "lahajati"
- },
- "ar-QA:1": {
-  "source": "lahajati"
- },
- "ar-QA:10": {
-  "source": "lahajati"
- },
- "ar-QA:11": {
-  "source": "lahajati"
- },
- "ar-QA:12": {
-  "source": "lahajati"
- },
- "ar-QA:13": {
-  "source": "lahajati"
- },
- "ar-QA:14": {
-  "source": "lahajati"
- },
- "ar-QA:15": {
-  "source": "lahajati"
- },
- "ar-QA:16": {
-  "source": "lahajati"
- },
- "ar-QA:17": {
-  "source": "lahajati"
- },
- "ar-QA:18": {
-  "source": "lahajati"
- },
- "ar-QA:19": {
-  "source": "lahajati"
- },
- "ar-QA:2": {
-  "source": "lahajati"
- },
- "ar-QA:20": {
-  "source": "lahajati"
- },
- "ar-QA:21": {
-  "source": "lahajati"
- },
- "ar-QA:22": {
-  "source": "lahajati"
- },
- "ar-QA:23": {
-  "source": "lahajati"
- },
- "ar-QA:24": {
-  "source": "lahajati"
- },
- "ar-QA:25": {
-  "source": "lahajati"
- },
- "ar-QA:26": {
-  "source": "lahajati"
- },
- "ar-QA:27": {
-  "source": "lahajati"
- },
- "ar-QA:28": {
-  "source": "lahajati"
- },
- "ar-QA:29": {
-  "source": "lahajati"
- },
- "ar-QA:3": {
-  "source": "lahajati"
- },
- "ar-QA:30": {
-  "source": "lahajati"
- },
- "ar-QA:31": {
-  "source": "lahajati"
- },
- "ar-QA:32": {
-  "source": "lahajati"
- },
- "ar-QA:33": {
-  "source": "lahajati"
- },
- "ar-QA:34": {
-  "source": "lahajati"
- },
- "ar-QA:35": {
-  "source": "lahajati"
- },
- "ar-QA:36": {
-  "source": "lahajati"
- },
- "ar-QA:37": {
-  "source": "lahajati"
- },
- "ar-QA:38": {
-  "source": "lahajati"
- },
- "ar-QA:4": {
-  "source": "lahajati"
- },
- "ar-QA:5": {
-  "source": "lahajati"
- },
- "ar-QA:6": {
-  "source": "lahajati"
- },
- "ar-QA:7": {
-  "source": "lahajati"
- },
- "ar-QA:8": {
-  "source": "lahajati"
- },
- "ar-QA:9": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:10": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:11": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:12": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:13": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:14": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:15": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:16": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:17": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:18": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:19": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:20": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:21": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:22": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:23": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:24": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:25": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:26": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:27": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:28": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:29": {
+  "source": "ttsmaker",
+  "voice": "700521",
+  "note": "regenerated on its own later: same supplier and voice, but not from the same batch as its neighbours"
+ },
+ "ar-EG:30": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:31": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:32": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:33": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:34": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:35": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:36": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:37": {
+  "source": "ttsmaker",
+  "voice": "700521"
+ },
+ "ar-EG:38": {
+  "source": "ttsmaker",
+  "voice": "700521"
  },
  "ar-SA:0": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:1": {
-  "source": "lahajati"
- },
- "ar-SA:10": {
-  "source": "lahajati"
- },
- "ar-SA:11": {
-  "source": "lahajati"
- },
- "ar-SA:12": {
-  "source": "lahajati"
- },
- "ar-SA:13": {
-  "source": "lahajati"
- },
- "ar-SA:14": {
-  "source": "lahajati"
- },
- "ar-SA:15": {
-  "source": "lahajati"
- },
- "ar-SA:16": {
-  "source": "lahajati"
- },
- "ar-SA:17": {
-  "source": "lahajati"
- },
- "ar-SA:18": {
-  "source": "lahajati"
- },
- "ar-SA:19": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:2": {
-  "source": "lahajati"
- },
- "ar-SA:20": {
-  "source": "lahajati"
- },
- "ar-SA:21": {
-  "source": "lahajati"
- },
- "ar-SA:22": {
-  "source": "lahajati"
- },
- "ar-SA:23": {
-  "source": "lahajati"
- },
- "ar-SA:24": {
-  "source": "lahajati"
- },
- "ar-SA:25": {
-  "source": "lahajati"
- },
- "ar-SA:26": {
-  "source": "lahajati"
- },
- "ar-SA:27": {
-  "source": "lahajati"
- },
- "ar-SA:28": {
-  "source": "lahajati"
- },
- "ar-SA:29": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:3": {
-  "source": "lahajati"
- },
- "ar-SA:30": {
-  "source": "lahajati"
- },
- "ar-SA:31": {
-  "source": "lahajati"
- },
- "ar-SA:32": {
-  "source": "lahajati"
- },
- "ar-SA:33": {
-  "source": "lahajati"
- },
- "ar-SA:34": {
-  "source": "lahajati"
- },
- "ar-SA:35": {
-  "source": "lahajati"
- },
- "ar-SA:36": {
-  "source": "lahajati"
- },
- "ar-SA:37": {
-  "source": "lahajati"
- },
- "ar-SA:38": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:4": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:5": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:6": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:7": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:8": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
  "ar-SA:9": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:0": {
-  "source": "lahajati"
+ "ar-SA:10": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:1": {
-  "source": "lahajati"
+ "ar-SA:11": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:10": {
-  "source": "lahajati"
+ "ar-SA:12": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:11": {
-  "source": "lahajati"
+ "ar-SA:13": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:12": {
-  "source": "lahajati"
+ "ar-SA:14": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:13": {
-  "source": "lahajati"
+ "ar-SA:15": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:14": {
-  "source": "lahajati"
+ "ar-SA:16": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:15": {
-  "source": "lahajati"
+ "ar-SA:17": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:16": {
-  "source": "lahajati"
+ "ar-SA:18": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:17": {
-  "source": "lahajati"
+ "ar-SA:19": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:18": {
-  "source": "lahajati"
+ "ar-SA:20": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:19": {
-  "source": "lahajati"
+ "ar-SA:21": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:2": {
-  "source": "lahajati"
+ "ar-SA:22": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:20": {
-  "source": "lahajati"
+ "ar-SA:23": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:21": {
-  "source": "lahajati"
+ "ar-SA:24": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:22": {
-  "source": "lahajati"
+ "ar-SA:25": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:23": {
-  "source": "lahajati"
+ "ar-SA:26": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:24": {
-  "source": "lahajati"
+ "ar-SA:27": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:25": {
-  "source": "lahajati"
+ "ar-SA:28": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:26": {
-  "source": "lahajati"
+ "ar-SA:29": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:27": {
-  "source": "lahajati"
+ "ar-SA:30": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:28": {
-  "source": "lahajati"
+ "ar-SA:31": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:29": {
-  "source": "lahajati"
+ "ar-SA:32": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:3": {
-  "source": "lahajati"
+ "ar-SA:33": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:30": {
-  "source": "lahajati"
+ "ar-SA:34": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:31": {
-  "source": "lahajati"
+ "ar-SA:35": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:32": {
-  "source": "lahajati"
+ "ar-SA:36": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:33": {
-  "source": "lahajati"
+ "ar-SA:37": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:34": {
-  "source": "lahajati"
+ "ar-SA:38": {
+  "source": "ttsmaker",
+  "voice": "700611"
  },
- "ar-TN:35": {
-  "source": "lahajati"
+ "ar-AE:0": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:36": {
-  "source": "lahajati"
+ "ar-AE:1": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:37": {
-  "source": "lahajati"
+ "ar-AE:2": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:38": {
-  "source": "lahajati"
+ "ar-AE:3": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:4": {
-  "source": "lahajati"
+ "ar-AE:4": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:5": {
-  "source": "lahajati"
+ "ar-AE:5": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:6": {
-  "source": "lahajati"
+ "ar-AE:6": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:7": {
-  "source": "lahajati"
+ "ar-AE:7": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:8": {
-  "source": "lahajati"
+ "ar-AE:8": {
+  "source": "ttsmaker",
+  "voice": "700641"
  },
- "ar-TN:9": {
-  "source": "lahajati"
+ "ar-AE:9": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:10": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:11": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:12": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:13": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:14": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:15": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:16": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:17": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:18": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:19": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:20": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:21": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:22": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:23": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:24": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:25": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:26": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:27": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:28": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:29": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:30": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:31": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:32": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:33": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:34": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:35": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:36": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:37": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-AE:38": {
+  "source": "ttsmaker",
+  "voice": "700641"
+ },
+ "ar-KW:0": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:1": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:2": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:3": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:4": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:5": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:6": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:7": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:8": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:9": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:10": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:11": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:12": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:13": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:14": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:15": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:16": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:17": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:18": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:19": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:20": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:21": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:22": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:23": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:24": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:25": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:26": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:27": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:28": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:29": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:30": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:31": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:32": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:33": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:34": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:35": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:36": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:37": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-KW:38": {
+  "source": "ttsmaker",
+  "voice": "700551"
+ },
+ "ar-QA:0": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:1": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:2": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:3": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:4": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:5": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:6": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:7": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:8": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:9": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:10": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:11": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:12": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:13": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:14": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:15": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:16": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:17": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:18": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:19": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:20": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:21": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:22": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:23": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:24": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:25": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:26": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:27": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:28": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:29": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:30": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:31": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:32": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:33": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:34": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:35": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:36": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:37": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-QA:38": {
+  "source": "ttsmaker",
+  "voice": "700601"
+ },
+ "ar-OM:0": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:1": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:2": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:3": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:4": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:5": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:6": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:7": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:8": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:9": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:10": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:11": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:12": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:13": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:14": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:15": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:16": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:17": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:18": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:19": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:20": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:21": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:22": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:23": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:24": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:25": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:26": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:27": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:28": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:29": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:30": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:31": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:32": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:33": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:34": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:35": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:36": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:37": {
+  "source": "ttsmaker",
+  "voice": "700591"
+ },
+ "ar-OM:38": {
+  "source": "ttsmaker",
+  "voice": "700591"
  },
  "ar-YE:0": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:1": {
-  "source": "lahajati"
- },
- "ar-YE:10": {
-  "source": "lahajati"
- },
- "ar-YE:11": {
-  "source": "lahajati"
- },
- "ar-YE:12": {
-  "source": "lahajati"
- },
- "ar-YE:13": {
-  "source": "lahajati"
- },
- "ar-YE:14": {
-  "source": "lahajati"
- },
- "ar-YE:15": {
-  "source": "lahajati"
- },
- "ar-YE:16": {
-  "source": "lahajati"
- },
- "ar-YE:17": {
-  "source": "lahajati"
- },
- "ar-YE:18": {
-  "source": "lahajati"
- },
- "ar-YE:19": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:2": {
-  "source": "lahajati"
- },
- "ar-YE:20": {
-  "source": "lahajati"
- },
- "ar-YE:21": {
-  "source": "lahajati"
- },
- "ar-YE:22": {
-  "source": "lahajati"
- },
- "ar-YE:23": {
-  "source": "lahajati"
- },
- "ar-YE:24": {
-  "source": "lahajati"
- },
- "ar-YE:25": {
-  "source": "lahajati"
- },
- "ar-YE:26": {
-  "source": "lahajati"
- },
- "ar-YE:27": {
-  "source": "lahajati"
- },
- "ar-YE:28": {
-  "source": "lahajati"
- },
- "ar-YE:29": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:3": {
-  "source": "lahajati"
- },
- "ar-YE:30": {
-  "source": "lahajati"
- },
- "ar-YE:31": {
-  "source": "lahajati"
- },
- "ar-YE:32": {
-  "source": "lahajati"
- },
- "ar-YE:33": {
-  "source": "lahajati"
- },
- "ar-YE:34": {
-  "source": "lahajati"
- },
- "ar-YE:35": {
-  "source": "lahajati"
- },
- "ar-YE:36": {
-  "source": "lahajati"
- },
- "ar-YE:37": {
-  "source": "lahajati"
- },
- "ar-YE:38": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:4": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:5": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:6": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:7": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:8": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
  },
  "ar-YE:9": {
-  "source": "lahajati"
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:10": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:11": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:12": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:13": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:14": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:15": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:16": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:17": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:18": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:19": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:20": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:21": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:22": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:23": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:24": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:25": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:26": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:27": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:28": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:29": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:30": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:31": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:32": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:33": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:34": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:35": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:36": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:37": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-YE:38": {
+  "source": "ttsmaker",
+  "voice": "700651"
+ },
+ "ar-MA:0": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:1": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:2": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:3": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:4": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:5": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:6": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:7": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:8": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:9": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:10": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:11": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:12": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:13": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:14": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:15": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:16": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:17": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:18": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:19": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:20": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:21": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:22": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:23": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:24": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:25": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:26": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:27": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:28": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:29": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:30": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:31": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:32": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:33": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:34": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:35": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:36": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:37": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-MA:38": {
+  "source": "ttsmaker",
+  "voice": "700581"
+ },
+ "ar-DZ:0": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:1": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:2": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:3": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:4": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:5": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:6": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:7": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:8": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:9": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:10": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:11": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:12": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:13": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:14": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:15": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:16": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:17": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:18": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:19": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:20": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:21": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:22": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:23": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:24": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:25": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:26": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:27": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:28": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:29": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:30": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:31": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:32": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:33": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:34": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:35": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:36": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:37": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-DZ:38": {
+  "source": "ttsmaker",
+  "voice": "700501"
+ },
+ "ar-TN:0": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:1": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:2": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:3": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:4": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:5": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:6": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:7": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:8": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:9": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:10": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:11": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:12": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:13": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:14": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:15": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:16": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:17": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:18": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:19": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:20": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:21": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:22": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:23": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:24": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:25": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:26": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:27": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:28": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:29": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:30": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:31": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:32": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:33": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:34": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:35": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:36": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:37": {
+  "source": "ttsmaker",
+  "voice": "700631"
+ },
+ "ar-TN:38": {
+  "source": "ttsmaker",
+  "voice": "700631"
  }
 }
