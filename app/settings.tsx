@@ -206,6 +206,7 @@ function ToggleRow({
           accessibilityRole="switch"
           accessibilityState={{ checked: value }}
           accessibilityLabel={label}
+          hitSlop={{ top: 6, bottom: 6, left: 4, right: 4 }}
           onPress={() => onChange(!value)}
           style={[
             styles.switch,
@@ -237,6 +238,7 @@ const styles = StyleSheet.create({
   },
   choice: {
     flexGrow: 1,
+    flexBasis: 150,
     minWidth: 120,
     minHeight: 56,
     borderWidth: 2,

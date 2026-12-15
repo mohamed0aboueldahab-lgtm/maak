@@ -165,6 +165,7 @@ export default function CardsScreen() {
               <Pressable
                 accessibilityRole="button"
                 accessibilityLabel={isFavorite ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة'}
+                hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
                 onPress={() => toggleFavorite(card.id)}
                 style={[styles.starButton, { backgroundColor: theme.colors.card, borderColor: theme.colors.border }]}
               >
