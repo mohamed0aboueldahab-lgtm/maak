@@ -36,13 +36,53 @@ const MANIFEST = {
   ],
 };
 
+const collect = (dir, filter, prefix) => {
+  if (!fs.existsSync(dir)) return [];
+  const out = [];
+  const walk = (d) => {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const full = path.join(d, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (!filter || filter(entry.name)) {
+        out.push(prefix + '/' + path.relative(DIST, full).split(path.sep).join('/'));
+      }
+    }
+  };
+  walk(dir);
+  return out;
+};
+
+const bundleFiles = collect(path.join(DIST, '_expo'), (n) => n.endsWith('.js') || n.endsWith('.css'), BASE);
+const entryMatch = (bundleFiles.find((f) => f.indexOf('/entry-') >= 0) || '').match(/entry-([a-f0-9]+)/);
+const buildId = entryMatch ? entryMatch[1] : 'v1';
+// ما يُخزَّن مسبقًا: الهيكل + الحزمة + أيقونات التثبيت + صوت اللهجة الافتراضية (مصر).
+// الفيديو وباقي اللهجات تُخزَّن عند أول استخدام حتى لا يكبر التثبيت.
+const defaultAudio = collect(path.join(DIST, 'assets', 'assets', 'audio', 'ar-EG'), (n) => n.endsWith('.mp3'), BASE);
+const SHELL = [
+  BASE + '/',
+  BASE + '/index.html',
+  BASE + '/manifest.webmanifest',
+  BASE + '/pwa-192.png',
+  BASE + '/pwa-512.png',
+  BASE + '/pwa-maskable-512.png',
+  ...bundleFiles,
+  ...defaultAudio,
+];
+
 const SERVICE_WORKER = `/* «معاك» — خدمة العمل دون إنترنت */
-const CACHE = 'maak-v1';
-const SHELL = ['${BASE}/', '${BASE}/index.html', '${BASE}/manifest.webmanifest'];
+const CACHE = 'maak-__BUILD__';
+const SHELL = __SHELL__;
+const INDEX = '__BASE__/index.html';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()),
+    caches
+      .open(CACHE)
+      .then((cache) =>
+        // كل ملف على حدة: ملف واحد مفقود لا يُفشل التثبيت كله.
+        Promise.all(SHELL.map((url) => cache.add(url).catch(() => null))),
+      )
+      .then(() => self.skipWaiting()),
   );
 });
 
@@ -62,29 +102,29 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // التنقل بين الصفحات: أعطِ الأولوية للشبكة ثم للنسخة المحفوظة.
+  // التنقل: الشبكة أولًا، وعند انقطاعها النسخة المحفوظة من صفحة التطبيق.
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('/index.html', copy));
+          caches.open(CACHE).then((cache) => cache.put(INDEX, copy)).catch(() => {});
           return response;
         })
-        .catch(() => caches.match('${BASE}/index.html').then((cached) => cached || caches.match('/'))),
+        .catch(() => caches.match(INDEX).then((cached) => cached || caches.match('__BASE__/'))),
     );
     return;
   }
 
-  // الأصول: من النسخة المحفوظة أولًا، ثم الشبكة مع حفظها للمرة القادمة.
+  // الأصول (الحزمة، الأصوات، الفيديو): المحفوظ أولًا ثم الشبكة مع حفظها.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;
       return fetch(request)
         .then((response) => {
-          if (response.ok) {
+          if (response.ok && response.type === 'basic') {
             const copy = response.clone();
-            caches.open(CACHE).then((cache) => cache.put(request, copy));
+            caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
           }
           return response;
         })
@@ -92,7 +132,10 @@ self.addEventListener('fetch', (event) => {
     }),
   );
 });
-`;
+`
+  .replace('__BUILD__', buildId)
+  .replace('__BASE__', BASE)
+  .replace('__SHELL__', JSON.stringify(SHELL, null, 2));
 
 const SW_REGISTER = `
 <script>
@@ -145,3 +188,4 @@ for (const [source, target] of [
 }
 
 console.log('تم تجهيز PWA: manifest + service worker + lang/dir');
+console.log('cache:', buildId, '| precached:', SHELL.length, '| egypt audio:', defaultAudio.length);

@@ -9,6 +9,7 @@ import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-cont
 import { AlertProvider } from '../src/alerts/AlertCenter';
 import { AppText } from '../src/components/AppText';
 import { Icon } from '../src/components/Icon';
+import { InstallPrompt } from '../src/components/InstallPrompt';
 import { SettingsProvider } from '../src/settings/SettingsContext';
 import { ThemeProvider, useTheme } from '../src/theme/ThemeProvider';
 
@@ -111,6 +112,8 @@ function Shell() {
           }}
         />
       </View>
+
+      <InstallPrompt />
 
       <View style={[styles.footer, { borderColor: theme.colors.border, backgroundColor: theme.colors.card }]}>
         <AppText size={13} color={theme.colors.mutedForeground} align="center">
