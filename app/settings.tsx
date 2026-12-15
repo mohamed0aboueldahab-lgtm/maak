@@ -11,7 +11,7 @@ import { useSettings } from '../src/settings/SettingsContext';
 import { useTheme } from '../src/theme/ThemeProvider';
 import { rateValue } from '../src/settings/SettingsContext';
 import { say, stopVoice } from '../src/lib/voice';
-import { DIALECTS, RATE_TEST_TEXT } from '../src/data/dialects';
+import { DIALECTS, rateTextFor } from '../src/data/dialects';
 
 const OPTIONS: { value: 'normal' | 'large' | 'xlarge'; label: string }[] = [
   { value: 'normal', label: 'عادي' },
@@ -52,7 +52,7 @@ export default function SettingsScreen() {
           icon="volume-2"
           variant="soft"
           size="md"
-          onPress={() => say(RATE_TEST_TEXT, { rate: rateValue(settings.speechRate), dialect: settings.dialect })}
+          onPress={() => say(rateTextFor(settings.dialect), { rate: rateValue(settings.speechRate), dialect: settings.dialect })}
         />
       </Section>
 
@@ -128,7 +128,7 @@ export default function SettingsScreen() {
             variant="soft"
             size="md"
             onPress={() =>
-              say(RATE_TEST_TEXT, {
+              say(rateTextFor(settings.dialect), {
                 rate: rateValue(settings.speechRate),
                 dialect: settings.dialect,
               })

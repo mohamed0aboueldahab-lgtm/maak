@@ -470,8 +470,26 @@ export const QUICK_TEXTS: Record<DialectCode, string[]> = {
   ],
 };
 
-/** عبارة تجربة سرعة القراءة — فصحى بسيطة تُقرأ بصوت كل لهجة. */
-export const RATE_TEST_TEXT = 'هذه سرعة القراءة المختارة في الإعدادات';
+/** عبارة تجربة سرعة القراءة — بلهجة كل بلد، وبنفس ترتيب البطاقات. */
+export const RATE_TEXTS: Record<DialectCode, string> = {
+  'ar-EG': 'دي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-SA': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-AE': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-KW': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-QA': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-OM': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+  'ar-YE': 'هذي سرعة القراءة اللي اخترتها من الإعدادات',
+  'ar-MA': 'هادي هي سرعة القراءة اللي ختارتِي في الإعدادات',
+  'ar-DZ': 'هذي هي سرعة القراءة اللي خترت في الإعدادات',
+  'ar-TN': 'هذي سرعة القراءة اللي اخترتها في الإعدادات',
+};
+
+/** العبارة الاحتياطية لو أضيفت لهجة بلا نص. */
+export const RATE_TEST_TEXT = RATE_TEXTS['ar-EG'];
+
+export function rateTextFor(code: DialectCode): string {
+  return RATE_TEXTS[code] ?? RATE_TEST_TEXT;
+}
 
 export function dialectByCode(code: DialectCode): Dialect {
   return DIALECTS.find((dialect) => dialect.code === code) ?? DIALECTS[0];
@@ -479,5 +497,5 @@ export function dialectByCode(code: DialectCode): Dialect {
 
 /** كل نصوص لهجة: ٣٢ بطاقة ثم ٦ رسائل سريعة ثم عبارة السرعة. */
 export function allTextsFor(code: DialectCode): string[] {
-  return [...CARD_TEXTS[code], ...QUICK_TEXTS[code], RATE_TEST_TEXT];
+  return [...CARD_TEXTS[code], ...QUICK_TEXTS[code], rateTextFor(code)];
 }
