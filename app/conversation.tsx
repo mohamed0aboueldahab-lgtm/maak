@@ -27,6 +27,7 @@ export default function ConversationScreen() {
   const [draft, setDraft] = useState('');
   const [turns, setTurns] = useState<Turn[]>([]);
   const [supported, setSupported] = useState(true);
+  const [unsupported, setUnsupported] = useState<string[]>([]);
   const recognizerRef = useRef<Recognizer | null>(null);
 
   useEffect(() => {
@@ -70,7 +71,12 @@ export default function ConversationScreen() {
   const send = () => {
     if (!draft.trim()) return;
     addTurn('me', draft);
-    say(draft, { rate: rateValue(settings.speechRate), dialect: settings.dialect });
+    setUnsupported([]);
+    say(draft, {
+      rate: rateValue(settings.speechRate),
+      dialect: settings.dialect,
+      onUnsupported: (missing) => setUnsupported(missing),
+    });
     setDraft('');
   };
 
@@ -146,6 +152,15 @@ export default function ConversationScreen() {
             },
           ]}
         />
+        {unsupported.length > 0 ? (
+          <Notice title="مش هينطق الرسالة كاملة">
+            <NoticeText>
+              الكلمات دي مش في بنك الأصوات ومفيش صوت عربي على الجهاز: {unsupported.join('، ')}.
+              التطبيق ما نطقش الرسالة بدل ما ينطقها ناقصة.
+            </NoticeText>
+          </Notice>
+        ) : null}
+
         <View style={styles.quickRow}>
           {(QUICK_TEXTS[settings.dialect] ?? QUICK_TEXTS['ar-EG']).slice(0, 3).map((phrase) => (
             <Button key={phrase} label={phrase} variant="outline" size="md" onPress={() => setDraft(phrase)} />

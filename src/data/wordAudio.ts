@@ -277,7 +277,19 @@ export const WORD_AUDIO: Record<string, number> = {
 export const WORD_AUDIO_COUNT = Object.keys(WORD_AUDIO).length;
 
 /** يقسّم النص إلى كلمات قابلة للنطق من البنك المحلي. */
+export function tokenizeText(text: string): string[] {
+  return text.split(/[\s،.!؟?:؛()"«»]+/).filter(Boolean);
+}
+
+export function hasWord(word: string): boolean {
+  return Object.prototype.hasOwnProperty.call(WORD_AUDIO, word);
+}
+
+/** كلمات النص التي لا يوجد لها تسجيل داخل بنك الأصوات. */
+export function wordsMissingFromBank(text: string): string[] {
+  return tokenizeText(text).filter((word) => !hasWord(word));
+}
+
 export function wordsForText(text: string): (number | null)[] {
-  const parts = text.split(/[\s،.!؟?:؛()"«»]+/).filter(Boolean);
-  return parts.map((word) => WORD_AUDIO[word] ?? null);
+  return tokenizeText(text).map((word) => WORD_AUDIO[word] ?? null);
 }

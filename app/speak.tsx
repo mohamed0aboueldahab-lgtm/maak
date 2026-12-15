@@ -5,6 +5,7 @@ import { AppText } from '../src/components/AppText';
 import { Button } from '../src/components/Button';
 import { FullscreenMessage } from '../src/components/FullscreenMessage';
 import { Screen, Section } from '../src/components/layout';
+import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
 import { QUICK_TEXTS } from '../src/data/dialects';
 import { PHRASE_AUDIO_COUNT } from '../src/data/phraseAudio';
@@ -20,6 +21,7 @@ export default function SpeakScreen() {
   const [text, setText] = useState('');
   const [speaking, setSpeaking] = useState(false);
   const [fullscreen, setFullscreen] = useState(false);
+  const [unsupported, setUnsupported] = useState<string[]>([]);
 
   const language = useMemo(() => detectLanguage(text), [text]);
   const quickMessages = QUICK_TEXTS[settings.dialect] ?? QUICK_TEXTS['ar-EG'];
@@ -32,10 +34,12 @@ export default function SpeakScreen() {
       return;
     }
     setSpeaking(true);
+    setUnsupported([]);
     say(text, {
       rate: rateValue(settings.speechRate),
       dialect: settings.dialect,
       onDone: () => setSpeaking(false),
+      onUnsupported: (missing) => setUnsupported(missing),
     })
       .then((started) => {
         if (!started) setSpeaking(false);
@@ -131,10 +135,20 @@ export default function SpeakScreen() {
             onPress={() => {
               stopVoice();
               setSpeaking(false);
+              setUnsupported([]);
               setText('');
             }}
           />
         </View>
+
+        {unsupported.length > 0 ? (
+          <Notice title="مش هينطق الجملة كاملة">
+            <NoticeText>
+              الكلمات دي مش موجودة في بنك الأصوات، ومفيش صوت عربي متاح على الجهاز ينطقها:{' '}
+              {unsupported.join('، ')}. عشان كده التطبيق ما نطقش الجملة بدل ما ينطقها ناقصة أو يغيّر كلامك.
+            </NoticeText>
+          </Notice>
+        ) : null}
 
         <View style={styles.metaRow}>
           <AppText size={14} color={theme.colors.mutedForeground}>

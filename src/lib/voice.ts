@@ -2,7 +2,7 @@ import { createAudioPlayer } from 'expo-audio';
 import { Image, Platform } from 'react-native';
 
 import { audioForText, audioForTextAnyDialect } from '../data/phraseAudio';
-import { wordsForText } from '../data/wordAudio';
+import { wordsForText, wordsMissingFromBank } from '../data/wordAudio';
 import { detectLanguage, loadVoices, pickVoice, speak as speakWithDevice, stopSpeaking } from './speech';
 
 /**
@@ -33,10 +33,18 @@ export function hasLocalWords(text: string): boolean {
   return words.length > 0 && words.every((word) => word !== null);
 }
 
-export async function say(
-  text: string,
-  options: { rate?: number; dialect?: string; onDone?: () => void } = {},
-): Promise<boolean> {
+export type SayOptions = {
+  rate?: number;
+  dialect?: string;
+  onDone?: () => void;
+  /**
+   * كلمات لا يوجد لها تسجيل ولا صوت جهاز ينطقها.
+   * تُعرض للمستخدم بدل نطق جملة ناقصة أو جملة مختلفة عمّا كُتب.
+   */
+  onUnsupported?: (missing: string[]) => void;
+};
+
+export async function say(text: string, options: SayOptions = {}): Promise<boolean> {
   const value = text.trim();
   if (!value) {
     options.onDone?.();
@@ -59,6 +67,12 @@ export async function say(
           language,
           onDone: options.onDone,
           onError: () => {
+            const missing = wordsMissingFromBank(value);
+            if (missing.length) {
+              options.onUnsupported?.(missing);
+              options.onDone?.();
+              return;
+            }
             const words = wordsForText(value).filter((word): word is number => word !== null);
             if (words.length) playAssets(words, rate, options.onDone);
             else options.onDone?.();
@@ -68,6 +82,15 @@ export async function say(
       }
     } catch {
       // لا صوت نظام: نكمل بالبنك المحلي
+    }
+
+    // لا صوت جهاز: البنك المحلي كلمة كلمة. لكن لا ننطق جملة ناقصة أبدًا —
+    // أي كلمة بلا تسجيل تعني أن ما سيُسمع ليس ما كُتب.
+    const missing = wordsMissingFromBank(value);
+    if (missing.length) {
+      options.onUnsupported?.(missing);
+      options.onDone?.();
+      return false;
     }
 
     const words = wordsForText(value).filter((word): word is number => word !== null);
