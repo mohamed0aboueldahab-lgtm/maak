@@ -28,16 +28,16 @@ export type Dialect = {
 };
 
 export const DIALECTS: Dialect[] = [
-  { code: 'ar-EG', label: 'مصري', country: 'مصر', voice: 'ar-EG-SalmaNeural' },
-  { code: 'ar-SA', label: 'سعودي', country: 'السعودية', voice: 'ar-SA-ZariyahNeural' },
-  { code: 'ar-AE', label: 'خليجي', country: 'الإمارات', voice: 'ar-AE-FatimaNeural' },
-  { code: 'ar-KW', label: 'كويتي', country: 'الكويت', voice: 'ar-KW-NouraNeural' },
-  { code: 'ar-QA', label: 'قطري', country: 'قطر', voice: 'ar-QA-AmalNeural' },
-  { code: 'ar-OM', label: 'عماني', country: 'عُمان', voice: 'ar-OM-AyshaNeural' },
-  { code: 'ar-YE', label: 'يمني', country: 'اليمن', voice: 'ar-YE-MaryamNeural' },
-  { code: 'ar-MA', label: 'مغربي', country: 'المغرب', voice: 'ar-MA-MounaNeural' },
-  { code: 'ar-DZ', label: 'جزائري', country: 'الجزائر', voice: 'ar-DZ-AminaNeural' },
-  { code: 'ar-TN', label: 'تونسي', country: 'تونس', voice: 'ar-TN-ReemNeural' },
+  { code: 'ar-EG', label: 'مصري', country: 'مصر', voice: '700521' },
+  { code: 'ar-SA', label: 'سعودي', country: 'السعودية', voice: '700611' },
+  { code: 'ar-AE', label: 'خليجي', country: 'الإمارات', voice: '700641' },
+  { code: 'ar-KW', label: 'كويتي', country: 'الكويت', voice: '700551' },
+  { code: 'ar-QA', label: 'قطري', country: 'قطر', voice: '700601' },
+  { code: 'ar-OM', label: 'عماني', country: 'عُمان', voice: '700591' },
+  { code: 'ar-YE', label: 'يمني', country: 'اليمن', voice: '700651' },
+  { code: 'ar-MA', label: 'مغربي', country: 'المغرب', voice: '700581' },
+  { code: 'ar-DZ', label: 'جزائري', country: 'الجزائر', voice: '700501' },
+  { code: 'ar-TN', label: 'تونسي', country: 'تونس', voice: '700631' },
 ];
 
 export const DEFAULT_DIALECT: DialectCode = 'ar-EG';
