@@ -46,13 +46,13 @@ export default function SignsScreen() {
     <Screen>
       <PageHeader
         title="قاموس لغة الإشارة"
-        description="فيديوهات حقيقية للكلمات المتاحة، وفهرس كامل للحروف والأرقام والكلمات يعمل بدون إنترنت."
+        description="كلمات لها فيديو حقيقي مرخّص، يعمل بدون إنترنت. لا نعرض أي كلمة بلا فيديو."
         icon="hand"
         tone="mint"
       />
 
       <View style={styles.tabs}>
-        {SIGN_CATEGORIES.map((category) => {
+        {SIGN_CATEGORIES.filter((category) => signsByCategory(category.id).length > 0).map((category) => {
           const selected = category.id === categoryId;
           return (
             <Pressable
@@ -77,23 +77,17 @@ export default function SignsScreen() {
       </View>
 
       <AppText size={14} color={theme.colors.mutedForeground}>
-        {stats.ready > 0
-          ? `${stats.ready} من ${stats.total} بفيديو مرخّص يعمل الآن.`
-          : `لا توجد فيديوهات في هذا القسم بعد (${stats.total} عنصرًا في الفهرس).`}
-        {stats.pending > 0
-          ? ` و${stats.pending} عنصرًا كان له فيديو في النسخة القديمة وينتظر تسوية الحقوق.`
-          : ''}
+        {`${stats.ready} كلمة بفيديو مرخّص يعمل الآن.`}
       </AppText>
 
       <View style={styles.grid}>
         {items.map((item) => {
           const ready = hasLicensedVideo(item.id);
-          const pending = item.sourceVideo === 'rights-pending';
           return (
             <View key={item.id} style={styles.cell}>
               <Pressable
                 accessibilityRole="button"
-                accessibilityLabel={`${item.label} — ${ready ? 'فيديو متوفر' : pending ? 'بانتظار إذن النشر' : 'قيد الإضافة'}`}
+                accessibilityLabel={`${item.label} — فيديو متوفر`}
                 onPress={() => setOpen(item)}
                 style={({ pressed }) => [
                   styles.item,
@@ -114,17 +108,9 @@ export default function SignsScreen() {
                   {item.label}
                 </AppText>
                 <View style={styles.status}>
-                  <Icon
-                    name={ready ? 'check' : pending ? 'lock' : 'clock'}
-                    size={13}
-                    color={ready ? theme.colors.success : theme.colors.mutedForeground}
-                  />
-                  <AppText
-                    size={12}
-                    weight={600}
-                    color={ready ? theme.colors.success : theme.colors.mutedForeground}
-                  >
-                    {ready ? 'فيديو متوفر' : pending ? 'بانتظار إذن النشر' : 'قيد الإضافة'}
+                  <Icon name="check" size={13} color={theme.colors.success} />
+                  <AppText size={12} weight={600} color={theme.colors.success}>
+                    فيديو متوفر
                   </AppText>
                 </View>
               </Pressable>
@@ -177,12 +163,7 @@ function SignModal({ item, onClose }: { item: SignItem | null; onClose: () => vo
             <View style={[styles.placeholder, { borderColor: theme.colors.border, backgroundColor: theme.colors.muted }]}>
               <Icon name="video-off" size={40} color={theme.colors.mutedForeground} />
               <AppText size={18} weight={700} color={theme.colors.mutedForeground} align="center">
-                {item?.sourceVideo === 'rights-pending' ? 'الفيديو جاهز وبانتظار إذن النشر' : 'فيديو الإشارة قيد الإضافة'}
-              </AppText>
-              <AppText size={14} color={theme.colors.mutedForeground} align="center">
-                {item?.sourceVideo === 'rights-pending'
-                  ? 'هذا العنصر كان له فيديو في النسخة القديمة، ولم يُنسخ إلى هذه النسخة.'
-                  : 'لم يكن لهذا العنصر فيديو في النسخة القديمة.'}
+                تعذّر تشغيل الفيديو
               </AppText>
             </View>
           )}

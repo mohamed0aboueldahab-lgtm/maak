@@ -8,6 +8,8 @@
  * طرف ثالث بلا ترخيص منشور، وحقوقها لم تُسوَ بعد.
  */
 
+import { SIGN_VIDEO_ASSETS } from './signVideos';
+
 export type SignCategoryId = 'letters' | 'numbers' | 'words';
 
 export type SignCategory = {
@@ -24,10 +26,8 @@ export const SIGN_CATEGORIES: SignCategory[] = [
 
 /** حالة العنصر من ناحية الفيديو. */
 export type SignSourceVideo =
-  /** كان له فيديو في النسخة القديمة، وحقوقه لم تُسوَّ بعد. */
-  | 'rights-pending'
-  /** لم يكن له فيديو في النسخة القديمة. */
-  | 'missing';
+  /** الفيديو مضمّن ومرخّص. لا يوجد عنصر بلا فيديو في القاموس. */
+  | 'licensed';
 
 export type SignItem = {
   id: string;
@@ -35,20 +35,6 @@ export type SignItem = {
   category: SignCategoryId;
   /** حالة النسخة القديمة — لا تعني توفر فيديو الآن. */
   sourceVideo: SignSourceVideo;
-};
-
-/**
- * الفيديوهات المرخّصة المضمّنة في التطبيق.
- * require() ثابتة لأن Metro يحتاج إلى معرفة الملفات وقت البناء.
- */
-export const SIGN_VIDEO_ASSETS: Record<string, number[]> = {
-  'word-father': [
-    require('../../assets/signs/father-1.mp4'),
-    require('../../assets/signs/father-2.mp4'),
-    require('../../assets/signs/father-3.mp4'),
-    require('../../assets/signs/father-4.mp4'),
-    require('../../assets/signs/father-5.mp4'),
-  ],
 };
 
 export function videosFor(itemId: string): number[] {
@@ -105,26 +91,64 @@ const NUMBERS: [string, string][] = [
 ];
 
 const WORDS: [string, string][] = [
-  ['hello', 'مرحبًا'],
-  ['thanks', 'شكرًا'],
-  ['please', 'من فضلك'],
-  ['yes', 'نعم'],
-  ['no', 'لا'],
-  ['sorry', 'آسف'],
-  ['good-morning', 'صباح الخير'],
-  ['mother', 'أم'],
   ['father', 'أب'],
-  ['family', 'أسرة'],
-  ['water', 'ماء'],
-  ['food', 'طعام'],
-  ['home', 'بيت'],
-  ['school', 'مدرسة'],
-  ['doctor', 'طبيب'],
-  ['help', 'مساعدة'],
-  ['love', 'حب'],
-  ['friend', 'صديق'],
+  ['akhoia', 'أخويا'],
+  ['alam', 'ألم'],
+  ['oda', 'أوضة'],
+  ['ehtrem-nfsk', 'احترم نفسك'],
+  ['ermy-wra-dhrk', 'ارمي ورا ضهرك'],
+  ['efrdha', 'افردها'],
+  ['elnhrda', 'النهاردة'],
+  ['bhab', 'بحب'],
+  ['bsor3a', 'بسرعة'],
+  ['bkrh', 'بكره'],
+  ['t3ban', 'تعبان'],
+  ['tmam', 'تمام'],
+  ['gomma', 'جمعة'],
+  ['hba-hba', 'حبة حبة'],
+  ['hta-hta', 'حتة حتة'],
+  ['harmy', 'حرامي'],
+  ['helw-awy', 'حلو أوي'],
+  ['khaif', 'خايف'],
+  ['khatbty', 'خطيبتي'],
+  ['khaly-balk', 'خلي بالك'],
+  ['docktor', 'دكتور'],
+  ['delwaty', 'دلوقتي'],
+  ['sbak', 'سباك'],
+  ['shar3', 'شارع'],
+  ['shbak', 'شباك'],
+  ['sahby', 'صاحبي'],
+  ['sabhl-elkheer', 'صباح الخير'],
+  ['sabhlala', 'صباح الفل'],
+  ['sadak', 'صدق'],
+  ['3amel-eh', 'عامل إيه'],
+  ['3waz', 'عايز'],
+  ['3rabia', 'عربية'],
+  ['3ieb', 'عيب'],
+  ['fatan', 'فتان'],
+  ['fokk-many', 'فكماني'],
+  ['flos', 'فلوس'],
+  ['fe-sark', 'في سرك'],
+  ['ktab', 'كتاب'],
+  ['kdab', 'كداب'],
+  ['kolya', 'كلية'],
+  ['mashy', 'ماشي'],
+  ['meraty', 'مراتي'],
+  ['msh-3waz', 'مش عايز'],
+  ['mash-mashy', 'مش ماشي'],
+  ['moshwash', 'مشوش'],
+  ['mafish', 'مفيش'],
+  ['makar', 'مكر'],
+  ['manzel', 'منزل'],
+  ['mohands', 'مهندس'],
+  ['whda-whda', 'وحدة وحدة'],
+  ['whashny', 'وحشتني'],
+  ['yallhwy', 'يا لهوي'],
+  ['yabky', 'يبكي'],
+  ['y7takr', 'يحتكر'],
+  ['yshtm', 'يشتم'],
+  ['yadhk', 'يضحك'],
 ];
-
 /** العناصر التي كان لها فيديو في النسخة القديمة (٤١ عنصرًا). */
 const HAD_VIDEO = new Set([
   ...LETTERS.map(([id]) => `letter-${id}`),
@@ -143,27 +167,12 @@ const HAD_VIDEO = new Set([
   'word-thanks',
 ]);
 
-export const SIGN_ITEMS: SignItem[] = [
-  ...LETTERS.map(([id, label]) => ({
-    id: `letter-${id}`,
-    label,
-    category: 'letters' as const,
-    sourceVideo: HAD_VIDEO.has(`letter-${id}`) ? ('rights-pending' as const) : ('missing' as const),
-  })),
-  ...NUMBERS.map(([id, label]) => ({
-    id: `number-${id}`,
-    label,
-    category: 'numbers' as const,
-    sourceVideo: HAD_VIDEO.has(`number-${id}`) ? ('rights-pending' as const) : ('missing' as const),
-  })),
-  ...WORDS.map(([id, label]) => ({
-    id: `word-${id}`,
-    label,
-    category: 'words' as const,
-    sourceVideo: HAD_VIDEO.has(`word-${id}`) ? ('rights-pending' as const) : ('missing' as const),
-  })),
-];
-
+export const SIGN_ITEMS: SignItem[] = WORDS.map(([id, label]) => ({
+  id: `word-${id}`,
+  label,
+  category: 'words' as const,
+  sourceVideo: 'licensed' as const,
+})).filter((item) => hasLicensedVideo(item.id));
 export function signsByCategory(category: SignCategoryId): SignItem[] {
   return SIGN_ITEMS.filter((item) => item.category === category);
 }

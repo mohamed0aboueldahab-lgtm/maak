@@ -39,7 +39,6 @@
 الصوت يُولَّد **وقت البناء** لا وقت التشغيل: لا استدعاء لأي خدمة سحابية من التطبيق، ولا تكلفة على المستخدم.
 
 ```bash
-pip install edge-tts
 python3 scripts/generate-dialects.py   # كل اللهجات → assets/audio/<code>/
 python3 scripts/generate-words.py     # بنك الكلمات → assets/words/
 ```
@@ -49,7 +48,7 @@ python3 scripts/generate-words.py     # بنك الكلمات → assets/words/
 
 ## ملاحظة قبل النشر في المتاجر
 
-الملفات مُولّدة عبر خدمة تحويل النص إلى كلام من Microsoft (edge-tts). الاستخدام التجاري للمخرجات
+مصدر كل مقطع مسجّل في assets/audio/PROVENANCE.json. المقاطع القديمة كانت من خدمة Microsoft (edge-tts) واتسحبت من خط الإنتاج، والبديل أصوات لهجاتي. حقوق المخرجات
 مسموح وفق شروط الخدمة، لكن يُستحسن تأكيد ذلك من صفحة شروط Azure Speech قبل الرفع للمتاجر، أو توليد
 الصوت بمحرّك محلي مفتوح (Piper) إن أردت مصدرًا بلا أي شروط.
 

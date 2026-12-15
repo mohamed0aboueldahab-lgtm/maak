@@ -1,0 +1,1172 @@
+{
+ "ar-AE:0": {
+  "source": "edge-tts"
+ },
+ "ar-AE:1": {
+  "source": "edge-tts"
+ },
+ "ar-AE:10": {
+  "source": "edge-tts"
+ },
+ "ar-AE:11": {
+  "source": "edge-tts"
+ },
+ "ar-AE:12": {
+  "source": "edge-tts"
+ },
+ "ar-AE:13": {
+  "source": "edge-tts"
+ },
+ "ar-AE:14": {
+  "source": "edge-tts"
+ },
+ "ar-AE:15": {
+  "source": "edge-tts"
+ },
+ "ar-AE:16": {
+  "source": "edge-tts"
+ },
+ "ar-AE:17": {
+  "source": "edge-tts"
+ },
+ "ar-AE:18": {
+  "source": "edge-tts"
+ },
+ "ar-AE:19": {
+  "source": "edge-tts"
+ },
+ "ar-AE:2": {
+  "source": "edge-tts"
+ },
+ "ar-AE:20": {
+  "source": "edge-tts"
+ },
+ "ar-AE:21": {
+  "source": "edge-tts"
+ },
+ "ar-AE:22": {
+  "source": "edge-tts"
+ },
+ "ar-AE:23": {
+  "source": "edge-tts"
+ },
+ "ar-AE:24": {
+  "source": "edge-tts"
+ },
+ "ar-AE:25": {
+  "source": "edge-tts"
+ },
+ "ar-AE:26": {
+  "source": "edge-tts"
+ },
+ "ar-AE:27": {
+  "source": "edge-tts"
+ },
+ "ar-AE:28": {
+  "source": "edge-tts"
+ },
+ "ar-AE:29": {
+  "source": "edge-tts"
+ },
+ "ar-AE:3": {
+  "source": "edge-tts"
+ },
+ "ar-AE:30": {
+  "source": "edge-tts"
+ },
+ "ar-AE:31": {
+  "source": "edge-tts"
+ },
+ "ar-AE:32": {
+  "source": "edge-tts"
+ },
+ "ar-AE:33": {
+  "source": "edge-tts"
+ },
+ "ar-AE:34": {
+  "source": "edge-tts"
+ },
+ "ar-AE:35": {
+  "source": "edge-tts"
+ },
+ "ar-AE:36": {
+  "source": "edge-tts"
+ },
+ "ar-AE:37": {
+  "source": "edge-tts"
+ },
+ "ar-AE:38": {
+  "source": "edge-tts"
+ },
+ "ar-AE:4": {
+  "source": "edge-tts"
+ },
+ "ar-AE:5": {
+  "source": "edge-tts"
+ },
+ "ar-AE:6": {
+  "source": "edge-tts"
+ },
+ "ar-AE:7": {
+  "source": "edge-tts"
+ },
+ "ar-AE:8": {
+  "source": "edge-tts"
+ },
+ "ar-AE:9": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:0": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:1": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:10": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:11": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:12": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:13": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:14": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:15": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:16": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:17": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:18": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:19": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:2": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:20": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:21": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:22": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:23": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:24": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:25": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:26": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:27": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:28": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:29": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:3": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:30": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:31": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:32": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:33": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:34": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:35": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:36": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:37": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:38": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:4": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:5": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:6": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:7": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:8": {
+  "source": "edge-tts"
+ },
+ "ar-DZ:9": {
+  "source": "edge-tts"
+ },
+ "ar-EG:0": {
+  "source": "edge-tts"
+ },
+ "ar-EG:1": {
+  "source": "edge-tts"
+ },
+ "ar-EG:10": {
+  "source": "edge-tts"
+ },
+ "ar-EG:11": {
+  "source": "edge-tts"
+ },
+ "ar-EG:12": {
+  "source": "edge-tts"
+ },
+ "ar-EG:13": {
+  "source": "edge-tts"
+ },
+ "ar-EG:14": {
+  "source": "edge-tts"
+ },
+ "ar-EG:15": {
+  "source": "edge-tts"
+ },
+ "ar-EG:16": {
+  "source": "edge-tts"
+ },
+ "ar-EG:17": {
+  "source": "edge-tts"
+ },
+ "ar-EG:18": {
+  "source": "edge-tts"
+ },
+ "ar-EG:19": {
+  "source": "edge-tts"
+ },
+ "ar-EG:2": {
+  "source": "edge-tts"
+ },
+ "ar-EG:20": {
+  "source": "edge-tts"
+ },
+ "ar-EG:21": {
+  "source": "edge-tts"
+ },
+ "ar-EG:22": {
+  "source": "edge-tts"
+ },
+ "ar-EG:23": {
+  "source": "edge-tts"
+ },
+ "ar-EG:24": {
+  "source": "edge-tts"
+ },
+ "ar-EG:25": {
+  "source": "edge-tts"
+ },
+ "ar-EG:26": {
+  "source": "edge-tts"
+ },
+ "ar-EG:27": {
+  "source": "edge-tts"
+ },
+ "ar-EG:28": {
+  "source": "edge-tts"
+ },
+ "ar-EG:29": {
+  "source": "edge-tts"
+ },
+ "ar-EG:3": {
+  "source": "edge-tts"
+ },
+ "ar-EG:30": {
+  "source": "edge-tts"
+ },
+ "ar-EG:31": {
+  "source": "edge-tts"
+ },
+ "ar-EG:32": {
+  "source": "edge-tts"
+ },
+ "ar-EG:33": {
+  "source": "edge-tts"
+ },
+ "ar-EG:34": {
+  "source": "edge-tts"
+ },
+ "ar-EG:35": {
+  "source": "edge-tts"
+ },
+ "ar-EG:36": {
+  "source": "edge-tts"
+ },
+ "ar-EG:37": {
+  "source": "edge-tts"
+ },
+ "ar-EG:38": {
+  "source": "edge-tts"
+ },
+ "ar-EG:4": {
+  "source": "edge-tts"
+ },
+ "ar-EG:5": {
+  "source": "edge-tts"
+ },
+ "ar-EG:6": {
+  "source": "edge-tts"
+ },
+ "ar-EG:7": {
+  "source": "edge-tts"
+ },
+ "ar-EG:8": {
+  "source": "edge-tts"
+ },
+ "ar-EG:9": {
+  "source": "edge-tts"
+ },
+ "ar-KW:0": {
+  "source": "edge-tts"
+ },
+ "ar-KW:1": {
+  "source": "edge-tts"
+ },
+ "ar-KW:10": {
+  "source": "edge-tts"
+ },
+ "ar-KW:11": {
+  "source": "edge-tts"
+ },
+ "ar-KW:12": {
+  "source": "edge-tts"
+ },
+ "ar-KW:13": {
+  "source": "edge-tts"
+ },
+ "ar-KW:14": {
+  "source": "edge-tts"
+ },
+ "ar-KW:15": {
+  "source": "edge-tts"
+ },
+ "ar-KW:16": {
+  "source": "edge-tts"
+ },
+ "ar-KW:17": {
+  "source": "edge-tts"
+ },
+ "ar-KW:18": {
+  "source": "edge-tts"
+ },
+ "ar-KW:19": {
+  "source": "edge-tts"
+ },
+ "ar-KW:2": {
+  "source": "edge-tts"
+ },
+ "ar-KW:20": {
+  "source": "edge-tts"
+ },
+ "ar-KW:21": {
+  "source": "edge-tts"
+ },
+ "ar-KW:22": {
+  "source": "edge-tts"
+ },
+ "ar-KW:23": {
+  "source": "edge-tts"
+ },
+ "ar-KW:24": {
+  "source": "edge-tts"
+ },
+ "ar-KW:25": {
+  "source": "edge-tts"
+ },
+ "ar-KW:26": {
+  "source": "edge-tts"
+ },
+ "ar-KW:27": {
+  "source": "edge-tts"
+ },
+ "ar-KW:28": {
+  "source": "edge-tts"
+ },
+ "ar-KW:29": {
+  "source": "edge-tts"
+ },
+ "ar-KW:3": {
+  "source": "edge-tts"
+ },
+ "ar-KW:30": {
+  "source": "edge-tts"
+ },
+ "ar-KW:31": {
+  "source": "edge-tts"
+ },
+ "ar-KW:32": {
+  "source": "edge-tts"
+ },
+ "ar-KW:33": {
+  "source": "edge-tts"
+ },
+ "ar-KW:34": {
+  "source": "edge-tts"
+ },
+ "ar-KW:35": {
+  "source": "edge-tts"
+ },
+ "ar-KW:36": {
+  "source": "edge-tts"
+ },
+ "ar-KW:37": {
+  "source": "edge-tts"
+ },
+ "ar-KW:38": {
+  "source": "edge-tts"
+ },
+ "ar-KW:4": {
+  "source": "edge-tts"
+ },
+ "ar-KW:5": {
+  "source": "edge-tts"
+ },
+ "ar-KW:6": {
+  "source": "edge-tts"
+ },
+ "ar-KW:7": {
+  "source": "edge-tts"
+ },
+ "ar-KW:8": {
+  "source": "edge-tts"
+ },
+ "ar-KW:9": {
+  "source": "edge-tts"
+ },
+ "ar-MA:0": {
+  "source": "edge-tts"
+ },
+ "ar-MA:1": {
+  "source": "edge-tts"
+ },
+ "ar-MA:10": {
+  "source": "edge-tts"
+ },
+ "ar-MA:11": {
+  "source": "edge-tts"
+ },
+ "ar-MA:12": {
+  "source": "edge-tts"
+ },
+ "ar-MA:13": {
+  "source": "edge-tts"
+ },
+ "ar-MA:14": {
+  "source": "edge-tts"
+ },
+ "ar-MA:15": {
+  "source": "edge-tts"
+ },
+ "ar-MA:16": {
+  "source": "edge-tts"
+ },
+ "ar-MA:17": {
+  "source": "edge-tts"
+ },
+ "ar-MA:18": {
+  "source": "edge-tts"
+ },
+ "ar-MA:19": {
+  "source": "edge-tts"
+ },
+ "ar-MA:2": {
+  "source": "edge-tts"
+ },
+ "ar-MA:20": {
+  "source": "edge-tts"
+ },
+ "ar-MA:21": {
+  "source": "edge-tts"
+ },
+ "ar-MA:22": {
+  "source": "edge-tts"
+ },
+ "ar-MA:23": {
+  "source": "edge-tts"
+ },
+ "ar-MA:24": {
+  "source": "edge-tts"
+ },
+ "ar-MA:25": {
+  "source": "edge-tts"
+ },
+ "ar-MA:26": {
+  "source": "edge-tts"
+ },
+ "ar-MA:27": {
+  "source": "edge-tts"
+ },
+ "ar-MA:28": {
+  "source": "edge-tts"
+ },
+ "ar-MA:29": {
+  "source": "edge-tts"
+ },
+ "ar-MA:3": {
+  "source": "edge-tts"
+ },
+ "ar-MA:30": {
+  "source": "edge-tts"
+ },
+ "ar-MA:31": {
+  "source": "edge-tts"
+ },
+ "ar-MA:32": {
+  "source": "edge-tts"
+ },
+ "ar-MA:33": {
+  "source": "edge-tts"
+ },
+ "ar-MA:34": {
+  "source": "edge-tts"
+ },
+ "ar-MA:35": {
+  "source": "edge-tts"
+ },
+ "ar-MA:36": {
+  "source": "edge-tts"
+ },
+ "ar-MA:37": {
+  "source": "edge-tts"
+ },
+ "ar-MA:38": {
+  "source": "edge-tts"
+ },
+ "ar-MA:4": {
+  "source": "edge-tts"
+ },
+ "ar-MA:5": {
+  "source": "edge-tts"
+ },
+ "ar-MA:6": {
+  "source": "edge-tts"
+ },
+ "ar-MA:7": {
+  "source": "edge-tts"
+ },
+ "ar-MA:8": {
+  "source": "edge-tts"
+ },
+ "ar-MA:9": {
+  "source": "edge-tts"
+ },
+ "ar-OM:0": {
+  "source": "edge-tts"
+ },
+ "ar-OM:1": {
+  "source": "edge-tts"
+ },
+ "ar-OM:10": {
+  "source": "edge-tts"
+ },
+ "ar-OM:11": {
+  "source": "edge-tts"
+ },
+ "ar-OM:12": {
+  "source": "edge-tts"
+ },
+ "ar-OM:13": {
+  "source": "edge-tts"
+ },
+ "ar-OM:14": {
+  "source": "edge-tts"
+ },
+ "ar-OM:15": {
+  "source": "edge-tts"
+ },
+ "ar-OM:16": {
+  "source": "edge-tts"
+ },
+ "ar-OM:17": {
+  "source": "edge-tts"
+ },
+ "ar-OM:18": {
+  "source": "edge-tts"
+ },
+ "ar-OM:19": {
+  "source": "edge-tts"
+ },
+ "ar-OM:2": {
+  "source": "edge-tts"
+ },
+ "ar-OM:20": {
+  "source": "edge-tts"
+ },
+ "ar-OM:21": {
+  "source": "edge-tts"
+ },
+ "ar-OM:22": {
+  "source": "edge-tts"
+ },
+ "ar-OM:23": {
+  "source": "edge-tts"
+ },
+ "ar-OM:24": {
+  "source": "edge-tts"
+ },
+ "ar-OM:25": {
+  "source": "edge-tts"
+ },
+ "ar-OM:26": {
+  "source": "edge-tts"
+ },
+ "ar-OM:27": {
+  "source": "edge-tts"
+ },
+ "ar-OM:28": {
+  "source": "edge-tts"
+ },
+ "ar-OM:29": {
+  "source": "edge-tts"
+ },
+ "ar-OM:3": {
+  "source": "edge-tts"
+ },
+ "ar-OM:30": {
+  "source": "edge-tts"
+ },
+ "ar-OM:31": {
+  "source": "edge-tts"
+ },
+ "ar-OM:32": {
+  "source": "edge-tts"
+ },
+ "ar-OM:33": {
+  "source": "edge-tts"
+ },
+ "ar-OM:34": {
+  "source": "edge-tts"
+ },
+ "ar-OM:35": {
+  "source": "edge-tts"
+ },
+ "ar-OM:36": {
+  "source": "edge-tts"
+ },
+ "ar-OM:37": {
+  "source": "edge-tts"
+ },
+ "ar-OM:38": {
+  "source": "edge-tts"
+ },
+ "ar-OM:4": {
+  "source": "edge-tts"
+ },
+ "ar-OM:5": {
+  "source": "edge-tts"
+ },
+ "ar-OM:6": {
+  "source": "edge-tts"
+ },
+ "ar-OM:7": {
+  "source": "edge-tts"
+ },
+ "ar-OM:8": {
+  "source": "edge-tts"
+ },
+ "ar-OM:9": {
+  "source": "edge-tts"
+ },
+ "ar-QA:0": {
+  "source": "edge-tts"
+ },
+ "ar-QA:1": {
+  "source": "edge-tts"
+ },
+ "ar-QA:10": {
+  "source": "edge-tts"
+ },
+ "ar-QA:11": {
+  "source": "edge-tts"
+ },
+ "ar-QA:12": {
+  "source": "edge-tts"
+ },
+ "ar-QA:13": {
+  "source": "edge-tts"
+ },
+ "ar-QA:14": {
+  "source": "edge-tts"
+ },
+ "ar-QA:15": {
+  "source": "edge-tts"
+ },
+ "ar-QA:16": {
+  "source": "edge-tts"
+ },
+ "ar-QA:17": {
+  "source": "edge-tts"
+ },
+ "ar-QA:18": {
+  "source": "edge-tts"
+ },
+ "ar-QA:19": {
+  "source": "edge-tts"
+ },
+ "ar-QA:2": {
+  "source": "edge-tts"
+ },
+ "ar-QA:20": {
+  "source": "edge-tts"
+ },
+ "ar-QA:21": {
+  "source": "edge-tts"
+ },
+ "ar-QA:22": {
+  "source": "edge-tts"
+ },
+ "ar-QA:23": {
+  "source": "edge-tts"
+ },
+ "ar-QA:24": {
+  "source": "edge-tts"
+ },
+ "ar-QA:25": {
+  "source": "edge-tts"
+ },
+ "ar-QA:26": {
+  "source": "edge-tts"
+ },
+ "ar-QA:27": {
+  "source": "edge-tts"
+ },
+ "ar-QA:28": {
+  "source": "edge-tts"
+ },
+ "ar-QA:29": {
+  "source": "edge-tts"
+ },
+ "ar-QA:3": {
+  "source": "edge-tts"
+ },
+ "ar-QA:30": {
+  "source": "edge-tts"
+ },
+ "ar-QA:31": {
+  "source": "edge-tts"
+ },
+ "ar-QA:32": {
+  "source": "edge-tts"
+ },
+ "ar-QA:33": {
+  "source": "edge-tts"
+ },
+ "ar-QA:34": {
+  "source": "edge-tts"
+ },
+ "ar-QA:35": {
+  "source": "edge-tts"
+ },
+ "ar-QA:36": {
+  "source": "edge-tts"
+ },
+ "ar-QA:37": {
+  "source": "edge-tts"
+ },
+ "ar-QA:38": {
+  "source": "edge-tts"
+ },
+ "ar-QA:4": {
+  "source": "edge-tts"
+ },
+ "ar-QA:5": {
+  "source": "edge-tts"
+ },
+ "ar-QA:6": {
+  "source": "edge-tts"
+ },
+ "ar-QA:7": {
+  "source": "edge-tts"
+ },
+ "ar-QA:8": {
+  "source": "edge-tts"
+ },
+ "ar-QA:9": {
+  "source": "edge-tts"
+ },
+ "ar-SA:0": {
+  "source": "edge-tts"
+ },
+ "ar-SA:1": {
+  "source": "edge-tts"
+ },
+ "ar-SA:10": {
+  "source": "edge-tts"
+ },
+ "ar-SA:11": {
+  "source": "edge-tts"
+ },
+ "ar-SA:12": {
+  "source": "edge-tts"
+ },
+ "ar-SA:13": {
+  "source": "edge-tts"
+ },
+ "ar-SA:14": {
+  "source": "edge-tts"
+ },
+ "ar-SA:15": {
+  "source": "edge-tts"
+ },
+ "ar-SA:16": {
+  "source": "edge-tts"
+ },
+ "ar-SA:17": {
+  "source": "edge-tts"
+ },
+ "ar-SA:18": {
+  "source": "edge-tts"
+ },
+ "ar-SA:19": {
+  "source": "edge-tts"
+ },
+ "ar-SA:2": {
+  "source": "edge-tts"
+ },
+ "ar-SA:20": {
+  "source": "edge-tts"
+ },
+ "ar-SA:21": {
+  "source": "edge-tts"
+ },
+ "ar-SA:22": {
+  "source": "edge-tts"
+ },
+ "ar-SA:23": {
+  "source": "edge-tts"
+ },
+ "ar-SA:24": {
+  "source": "edge-tts"
+ },
+ "ar-SA:25": {
+  "source": "edge-tts"
+ },
+ "ar-SA:26": {
+  "source": "edge-tts"
+ },
+ "ar-SA:27": {
+  "source": "edge-tts"
+ },
+ "ar-SA:28": {
+  "source": "edge-tts"
+ },
+ "ar-SA:29": {
+  "source": "edge-tts"
+ },
+ "ar-SA:3": {
+  "source": "edge-tts"
+ },
+ "ar-SA:30": {
+  "source": "edge-tts"
+ },
+ "ar-SA:31": {
+  "source": "edge-tts"
+ },
+ "ar-SA:32": {
+  "source": "edge-tts"
+ },
+ "ar-SA:33": {
+  "source": "edge-tts"
+ },
+ "ar-SA:34": {
+  "source": "edge-tts"
+ },
+ "ar-SA:35": {
+  "source": "edge-tts"
+ },
+ "ar-SA:36": {
+  "source": "edge-tts"
+ },
+ "ar-SA:37": {
+  "source": "edge-tts"
+ },
+ "ar-SA:38": {
+  "source": "edge-tts"
+ },
+ "ar-SA:4": {
+  "source": "edge-tts"
+ },
+ "ar-SA:5": {
+  "source": "edge-tts"
+ },
+ "ar-SA:6": {
+  "source": "edge-tts"
+ },
+ "ar-SA:7": {
+  "source": "edge-tts"
+ },
+ "ar-SA:8": {
+  "source": "edge-tts"
+ },
+ "ar-SA:9": {
+  "source": "edge-tts"
+ },
+ "ar-TN:0": {
+  "source": "edge-tts"
+ },
+ "ar-TN:1": {
+  "source": "edge-tts"
+ },
+ "ar-TN:10": {
+  "source": "edge-tts"
+ },
+ "ar-TN:11": {
+  "source": "edge-tts"
+ },
+ "ar-TN:12": {
+  "source": "edge-tts"
+ },
+ "ar-TN:13": {
+  "source": "edge-tts"
+ },
+ "ar-TN:14": {
+  "source": "edge-tts"
+ },
+ "ar-TN:15": {
+  "source": "edge-tts"
+ },
+ "ar-TN:16": {
+  "source": "edge-tts"
+ },
+ "ar-TN:17": {
+  "source": "edge-tts"
+ },
+ "ar-TN:18": {
+  "source": "edge-tts"
+ },
+ "ar-TN:19": {
+  "source": "edge-tts"
+ },
+ "ar-TN:2": {
+  "source": "edge-tts"
+ },
+ "ar-TN:20": {
+  "source": "edge-tts"
+ },
+ "ar-TN:21": {
+  "source": "edge-tts"
+ },
+ "ar-TN:22": {
+  "source": "edge-tts"
+ },
+ "ar-TN:23": {
+  "source": "edge-tts"
+ },
+ "ar-TN:24": {
+  "source": "edge-tts"
+ },
+ "ar-TN:25": {
+  "source": "edge-tts"
+ },
+ "ar-TN:26": {
+  "source": "edge-tts"
+ },
+ "ar-TN:27": {
+  "source": "edge-tts"
+ },
+ "ar-TN:28": {
+  "source": "edge-tts"
+ },
+ "ar-TN:29": {
+  "source": "edge-tts"
+ },
+ "ar-TN:3": {
+  "source": "edge-tts"
+ },
+ "ar-TN:30": {
+  "source": "edge-tts"
+ },
+ "ar-TN:31": {
+  "source": "edge-tts"
+ },
+ "ar-TN:32": {
+  "source": "edge-tts"
+ },
+ "ar-TN:33": {
+  "source": "edge-tts"
+ },
+ "ar-TN:34": {
+  "source": "edge-tts"
+ },
+ "ar-TN:35": {
+  "source": "edge-tts"
+ },
+ "ar-TN:36": {
+  "source": "edge-tts"
+ },
+ "ar-TN:37": {
+  "source": "edge-tts"
+ },
+ "ar-TN:38": {
+  "source": "edge-tts"
+ },
+ "ar-TN:4": {
+  "source": "edge-tts"
+ },
+ "ar-TN:5": {
+  "source": "edge-tts"
+ },
+ "ar-TN:6": {
+  "source": "edge-tts"
+ },
+ "ar-TN:7": {
+  "source": "edge-tts"
+ },
+ "ar-TN:8": {
+  "source": "edge-tts"
+ },
+ "ar-TN:9": {
+  "source": "edge-tts"
+ },
+ "ar-YE:0": {
+  "source": "edge-tts"
+ },
+ "ar-YE:1": {
+  "source": "edge-tts"
+ },
+ "ar-YE:10": {
+  "source": "edge-tts"
+ },
+ "ar-YE:11": {
+  "source": "edge-tts"
+ },
+ "ar-YE:12": {
+  "source": "edge-tts"
+ },
+ "ar-YE:13": {
+  "source": "edge-tts"
+ },
+ "ar-YE:14": {
+  "source": "edge-tts"
+ },
+ "ar-YE:15": {
+  "source": "edge-tts"
+ },
+ "ar-YE:16": {
+  "source": "edge-tts"
+ },
+ "ar-YE:17": {
+  "source": "edge-tts"
+ },
+ "ar-YE:18": {
+  "source": "edge-tts"
+ },
+ "ar-YE:19": {
+  "source": "edge-tts"
+ },
+ "ar-YE:2": {
+  "source": "edge-tts"
+ },
+ "ar-YE:20": {
+  "source": "edge-tts"
+ },
+ "ar-YE:21": {
+  "source": "edge-tts"
+ },
+ "ar-YE:22": {
+  "source": "edge-tts"
+ },
+ "ar-YE:23": {
+  "source": "edge-tts"
+ },
+ "ar-YE:24": {
+  "source": "edge-tts"
+ },
+ "ar-YE:25": {
+  "source": "edge-tts"
+ },
+ "ar-YE:26": {
+  "source": "edge-tts"
+ },
+ "ar-YE:27": {
+  "source": "edge-tts"
+ },
+ "ar-YE:28": {
+  "source": "edge-tts"
+ },
+ "ar-YE:29": {
+  "source": "edge-tts"
+ },
+ "ar-YE:3": {
+  "source": "edge-tts"
+ },
+ "ar-YE:30": {
+  "source": "edge-tts"
+ },
+ "ar-YE:31": {
+  "source": "edge-tts"
+ },
+ "ar-YE:32": {
+  "source": "edge-tts"
+ },
+ "ar-YE:33": {
+  "source": "edge-tts"
+ },
+ "ar-YE:34": {
+  "source": "edge-tts"
+ },
+ "ar-YE:35": {
+  "source": "edge-tts"
+ },
+ "ar-YE:36": {
+  "source": "edge-tts"
+ },
+ "ar-YE:37": {
+  "source": "edge-tts"
+ },
+ "ar-YE:38": {
+  "source": "edge-tts"
+ },
+ "ar-YE:4": {
+  "source": "edge-tts"
+ },
+ "ar-YE:5": {
+  "source": "edge-tts"
+ },
+ "ar-YE:6": {
+  "source": "edge-tts"
+ },
+ "ar-YE:7": {
+  "source": "edge-tts"
+ },
+ "ar-YE:8": {
+  "source": "edge-tts"
+ },
+ "ar-YE:9": {
+  "source": "edge-tts"
+ }
+}
