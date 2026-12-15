@@ -52,13 +52,16 @@ const INDEX = '/maak/index.html';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) =>
-        // كل ملف على حدة: ملف واحد مفقود لا يُفشل التثبيت كله.
-        Promise.all(SHELL.map((url) => cache.add(url).catch(() => null))),
-      )
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      // دفعات صغيرة: كل ملف على حدة حتى لا يُفشل التثبيت بملف مفقود،
+      // وبالتتابع حتى لا يرفض الخادم عشرات الطلبات المتزامنة.
+      const BATCH = 6;
+      for (let i = 0; i < SHELL.length; i += BATCH) {
+        await Promise.all(SHELL.slice(i, i + BATCH).map((url) => cache.add(url).catch(() => null)));
+      }
+      await self.skipWaiting();
+    })(),
   );
 });
 
