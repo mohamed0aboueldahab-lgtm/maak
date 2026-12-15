@@ -12,7 +12,9 @@ import {
   createRecognizer,
   DIALECTS,
   DialectCode,
+  isOffline,
   isSecureContext,
+  OFFLINE_RECOGNITION_ERROR,
   recognitionSupported,
   Recognizer,
   RecognitionErrorInfo,
@@ -51,6 +53,10 @@ export default function SpeechScreen() {
   const start = useCallback(() => {
     setError(null);
     setSilence(false);
+    if (isOffline()) {
+      setError(OFFLINE_RECOGNITION_ERROR);
+      return;
+    }
     const recognizer = createRecognizer(
       {
         onStateChange: setStatus,

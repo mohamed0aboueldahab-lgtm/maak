@@ -6,7 +6,7 @@ import { Button } from '../src/components/Button';
 import { Screen } from '../src/components/layout';
 import { Notice, NoticeText } from '../src/components/Notice';
 import { PageHeader } from '../src/components/PageHeader';
-import { createRecognizer, isSecureContext, recognitionSupported, Recognizer } from '../src/lib/speechRecognition';
+import { createRecognizer, isOffline, isSecureContext, OFFLINE_RECOGNITION_ERROR, recognitionSupported, Recognizer } from '../src/lib/speechRecognition';
 import { say, stopVoice } from '../src/lib/voice';
 import { QUICK_TEXTS } from '../src/data/dialects';
 import { rateValue, useSettings } from '../src/settings/SettingsContext';
@@ -28,6 +28,7 @@ export default function ConversationScreen() {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [supported, setSupported] = useState(true);
   const [unsupported, setUnsupported] = useState<string[]>([]);
+  const [offlineBlocked, setOfflineBlocked] = useState(false);
   const recognizerRef = useRef<Recognizer | null>(null);
 
   useEffect(() => {
@@ -45,6 +46,11 @@ export default function ConversationScreen() {
   }, []);
 
   const startListening = () => {
+    if (isOffline()) {
+      setOfflineBlocked(true);
+      return;
+    }
+    setOfflineBlocked(false);
     const recognizer = createRecognizer(
       {
         onStateChange: (state) => setListening(state !== 'idle'),
@@ -112,6 +118,12 @@ export default function ConversationScreen() {
           {live || (listening ? 'نستمع…' : 'اضغط «استمع» ليظهر كلامه هنا.')}
         </AppText>
       </View>
+
+      {offlineBlocked ? (
+        <Notice tone="warning" title={OFFLINE_RECOGNITION_ERROR.title}>
+          <NoticeText>{OFFLINE_RECOGNITION_ERROR.body}</NoticeText>
+        </Notice>
+      ) : null}
 
       {!supported ? (
         <Notice tone="warning" title="تحويل الكلام إلى نص غير متاح على هذا الجهاز">

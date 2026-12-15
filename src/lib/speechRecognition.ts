@@ -46,8 +46,8 @@ export const RECOGNITION_ERRORS: Record<string, RecognitionErrorInfo> = {
     fatal: true,
   },
   network: {
-    title: 'مشكلة في الاتصال',
-    body: 'خدمة التعرّف على الكلام في بعض المتصفحات تحتاج اتصالًا بالإنترنت. تحقق من الاتصال وحاول مرة أخرى.',
+    title: 'تحويل الكلام إلى نص يحتاج إنترنت',
+    body: 'النسخة الحالية من تحويل الكلام إلى نص تعمل عبر الإنترنت فقط، ولا تعمل دون اتصال. وصّل الجهاز بالشبكة ثم اضغط «ابدأ الاستماع» مرة أخرى.',
     fatal: true,
   },
   'language-not-supported': {
@@ -104,6 +104,19 @@ declare global {
     SpeechRecognition?: new () => SpeechRecognitionLike;
     webkitSpeechRecognition?: new () => SpeechRecognitionLike;
   }
+}
+
+export const OFFLINE_RECOGNITION_ERROR: RecognitionErrorInfo = {
+  title: 'تحويل الكلام إلى نص يحتاج إنترنت',
+  body: 'النسخة الحالية من تحويل الكلام إلى نص تعمل عبر الإنترنت فقط، ولا تعمل دون اتصال. وصّل الجهاز بالشبكة ثم حاول مرة أخرى.',
+  fatal: true,
+};
+
+/** هل الجهاز غير متصل الآن؟ (التحقق للمتصفح فقط) */
+export function isOffline(): boolean {
+  if (Platform.OS !== 'web') return false;
+  if (typeof navigator === 'undefined') return false;
+  return navigator.onLine === false;
 }
 
 export function getRecognitionCtor(): (new () => SpeechRecognitionLike) | null {
