@@ -1,0 +1,330 @@
+[
+ {
+  "dialect": "ar-QA",
+  "index": 7,
+  "kind": "card",
+  "before": "أنا بخير، مشكور",
+  "after": "أنا زين، يعطيك العافية",
+  "source": "openarabic.org/qatari-arabic-resources (أنا زين، يعطيك العافية)"
+ },
+ {
+  "dialect": "ar-QA",
+  "index": 8,
+  "kind": "card",
+  "before": "أستاذ، لو سمحت أعد الشرح",
+  "after": "أستاذ، لو سمحت عيد الشرح",
+  "source": "storylearning Gulf list (ممكن تعيد)"
+ },
+ {
+  "dialect": "ar-QA",
+  "index": 24,
+  "kind": "card",
+  "before": "هذا كل شي، مشكور",
+  "after": "هذا كل شي، يعطيك العافية",
+  "source": "openarabic.org/qatari-arabic-resources (يعطيك العافية)"
+ },
+ {
+  "dialect": "ar-QA",
+  "index": 26,
+  "kind": "card",
+  "before": "أحتاج مساعدة بسرعة!",
+  "after": "ممكن تساعدني بسرعة!",
+  "source": "easyarabicnow.com (ممكن تساعدني)"
+ },
+ {
+  "dialect": "ar-QA",
+  "index": 35,
+  "kind": "quick",
+  "before": "مشكور",
+  "after": "يعطيك العافية",
+  "source": ""
+ },
+ {
+  "dialect": "ar-QA",
+  "index": 36,
+  "kind": "quick",
+  "before": "أحتاج مساعدة",
+  "after": "ممكن تساعدني؟",
+  "source": "easyarabicnow.com (ممكن تساعدني)"
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 5,
+  "kind": "card",
+  "before": "انتظر شوي من فضلك",
+  "after": "انتظر شوي لو سمحت",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 6,
+  "kind": "card",
+  "before": "هلا، كيف حالك؟",
+  "after": "حياك، مو أخبارك؟",
+  "source": "openarabic.org/omani-arabic-resources (حياك، مو أخبارك)"
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 7,
+  "kind": "card",
+  "before": "أنا بخير، مشكور",
+  "after": "زين، الحمد لله",
+  "source": "openarabic.org/omani-arabic-resources (زين = good, بخير الحمد لله)"
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 8,
+  "kind": "card",
+  "before": "أستاذ، من فضلك أعد الشرح",
+  "after": "أستاذ، لو سمحت أعد الشرح",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 9,
+  "kind": "card",
+  "before": "من فضلك اكتب على السبورة",
+  "after": "لو سمحت اكتب على السبورة",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 14,
+  "kind": "card",
+  "before": "أنا ضعيف السمع، من فضلك اكتب لي",
+  "after": "أنا ضعيف السمع، لو سمحت اكتب لي",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 17,
+  "kind": "card",
+  "before": "متى آخذ الدواء؟",
+  "after": "متى آخذ الدوا؟",
+  "source": "Gulf-wide (الدوا)"
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 18,
+  "kind": "card",
+  "before": "من فضلك اكتب التعليمات في ورقة",
+  "after": "لو سمحت اكتب التعليمات في ورقة",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 23,
+  "kind": "card",
+  "before": "أريد الفاتورة من فضلك",
+  "after": "باغي الفاتورة لو سمحت",
+  "source": "openarabic.org/omani-arabic-resources (باغي = I want)"
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 25,
+  "kind": "card",
+  "before": "اكتب السعر من فضلك",
+  "after": "اكتب السعر لو سمحت",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 27,
+  "kind": "card",
+  "before": "اتصل بالإسعاف من فضلك (٩٩٩٩)",
+  "after": "اتصل بالإسعاف لو سمحت (٩٩٩٩)",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 28,
+  "kind": "card",
+  "before": "اتصل بالشرطة من فضلك (٩٩٩٩)",
+  "after": "اتصل بالشرطة لو سمحت (٩٩٩٩)",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 30,
+  "kind": "card",
+  "before": "من فضلك اتصل بأهلي",
+  "after": "لو سمحت اتصل بأهلي",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 32,
+  "kind": "quick",
+  "before": "من فضلك تكلم على راحتك",
+  "after": "لو سمحت تكلم على راحتك",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 34,
+  "kind": "quick",
+  "before": "ما فهمت، من فضلك كرر",
+  "after": "ما فهمت، لو سمحت كرر",
+  "source": ""
+ },
+ {
+  "dialect": "ar-OM",
+  "index": 37,
+  "kind": "quick",
+  "before": "من فضلك اكتب اللي تقوله",
+  "after": "لو سمحت اكتب اللي تقوله",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 1,
+  "kind": "card",
+  "before": "اشتي أشرب ماء",
+  "after": "أشتي أشرب ماء",
+  "source": "spelling only (اشتي → أشتي)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 3,
+  "kind": "card",
+  "before": "أنا تعبان واشتي أرتاح",
+  "after": "أنا تعبان وأشتي أرتاح",
+  "source": "spelling only (اشتي → أشتي)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 5,
+  "kind": "card",
+  "before": "انتظر شوية من فضلك",
+  "after": "انتظر شوية لو سمحت",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 6,
+  "kind": "card",
+  "before": "أهلاً، كيف حالك؟",
+  "after": "أهلاً، ايش عامل؟",
+  "source": "industryarabic.com/yemeni-arabic-translation (ايش عامل = what is up)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 7,
+  "kind": "card",
+  "before": "أنا بخير، مشكور",
+  "after": "زين، الحمد لله",
+  "source": "openarabic.org/omani-arabic-resources (زين = good, بخير الحمد لله)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 8,
+  "kind": "card",
+  "before": "أستاذ، من فضلك أعد الشرح",
+  "after": "أستاذ، لو سمحت أعد الشرح",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 9,
+  "kind": "card",
+  "before": "من فضلك اكتب على السبورة",
+  "after": "لو سمحت اكتب على السبورة",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 14,
+  "kind": "card",
+  "before": "أنا ضعيف السمع، من فضلك اكتب لي",
+  "after": "أنا ضعيف السمع، لو سمحت اكتب لي",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 17,
+  "kind": "card",
+  "before": "متى آخذ الدواء؟",
+  "after": "متى آخذ الدوا؟",
+  "source": "Gulf-wide (الدوا)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 18,
+  "kind": "card",
+  "before": "من فضلك اكتب التعليمات في ورقة",
+  "after": "لو سمحت اكتب التعليمات في ورقة",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 23,
+  "kind": "card",
+  "before": "اشتي الفاتورة من فضلك",
+  "after": "أشتي الفاتورة لو سمحت",
+  "source": "openarabic.org/yemeni-arabic-resources (أشتي)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 25,
+  "kind": "card",
+  "before": "اكتب السعر من فضلك",
+  "after": "اكتب السعر لو سمحت",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 27,
+  "kind": "card",
+  "before": "اتصل بالإسعاف من فضلك (١٩١)",
+  "after": "اتصل بالإسعاف لو سمحت (١٩١)",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 28,
+  "kind": "card",
+  "before": "اتصل بالشرطة من فضلك (١٩٤)",
+  "after": "اتصل بالشرطة لو سمحت (١٩٤)",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 30,
+  "kind": "card",
+  "before": "من فضلك اتصل بأهلي",
+  "after": "لو سمحت اتصل بأهلي",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 32,
+  "kind": "quick",
+  "before": "من فضلك تكلم على راحتك",
+  "after": "لو سمحت تكلم على راحتك",
+  "source": ""
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 34,
+  "kind": "quick",
+  "before": "ما فهمت، من فضلك كرر",
+  "after": "ما فهمت، ممكن تعيد؟",
+  "source": "naberbook Yemeni list (ما فهمت — ممكن تعيد؟)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 35,
+  "kind": "quick",
+  "before": "مشكور",
+  "after": "شكراً كثير",
+  "source": "naberbook Yemeni list (شكراً كثير)"
+ },
+ {
+  "dialect": "ar-YE",
+  "index": 37,
+  "kind": "quick",
+  "before": "من فضلك اكتب اللي تقوله",
+  "after": "لو سمحت اكتب اللي تقوله",
+  "source": ""
+ }
+]
