@@ -1639,159 +1639,276 @@
   "voice": "700631"
  },
  "ar-YE:0": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:1": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:10": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:11": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:12": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:13": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:14": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:15": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:16": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:17": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:18": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:19": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:2": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:20": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:21": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:22": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:23": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:24": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:25": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:26": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:27": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:28": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:29": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:3": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:30": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:31": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:32": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:33": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:34": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:35": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:36": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:37": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:38": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:4": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:5": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:6": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:7": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:8": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-YE:9": {
-  "source": "ttsmaker",
-  "voice": "700651"
+  "dialect": "اليمنية (الصنعانية)",
+  "installed_at": "2026-12-24T10:31:04",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  }
 }
