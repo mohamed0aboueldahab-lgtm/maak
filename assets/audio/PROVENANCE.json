@@ -1444,160 +1444,277 @@
   "voice_id": "36182"
  },
  "ar-SA:0": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:1": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:10": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:11": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:12": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:13": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:14": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:15": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:16": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:17": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:18": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:19": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:2": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:20": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:21": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:22": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:23": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:24": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:25": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:26": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:27": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:28": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:29": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:3": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:30": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:31": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:32": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:33": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:34": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:35": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:36": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:37": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:38": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:4": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:5": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:6": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:7": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:8": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-SA:9": {
-  "source": "ttsmaker",
-  "voice": "700611"
+  "dialect": "السعودية (النجدية)",
+  "installed_at": "2026-12-29T09:32:59",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-TN:0": {
   "source": "ttsmaker",
