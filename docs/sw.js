@@ -1,5 +1,5 @@
 /* «معاك» — خدمة العمل دون إنترنت */
-const CACHE = 'maak-fdb8e19e06ecf4c37a6b1fb84f0f1e30';
+const CACHE = 'maak-56302c81526e7387795e33604b073fb7';
 const SHELL = [
   "/maak/",
   "/maak/index.html",
@@ -7,7 +7,7 @@ const SHELL = [
   "/maak/pwa-192.png",
   "/maak/pwa-512.png",
   "/maak/pwa-maskable-512.png",
-  "/maak/_expo/static/js/web/entry-fdb8e19e06ecf4c37a6b1fb84f0f1e30.js",
+  "/maak/_expo/static/js/web/entry-56302c81526e7387795e33604b073fb7.js",
   "/maak/assets/assets/audio/ar-EG/00.44cf6787409615fc9aa4d34dfa482d6e.mp3",
   "/maak/assets/assets/audio/ar-EG/01.9ed8cc79de8f5481994a50c6bac94080.mp3",
   "/maak/assets/assets/audio/ar-EG/02.a57e4a38204531754e1bf25733efaa09.mp3",

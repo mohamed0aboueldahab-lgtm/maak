@@ -702,160 +702,277 @@
   "voice_id": "36182"
  },
  "ar-KW:0": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:1": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:10": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:11": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:12": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:13": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:14": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:15": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:16": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:17": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:18": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:19": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:2": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:20": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:21": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:22": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:23": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:24": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:25": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:26": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:27": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:28": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:29": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:3": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:30": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:31": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:32": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:33": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:34": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:35": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:36": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:37": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:38": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:4": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:5": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:6": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:7": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:8": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-KW:9": {
-  "source": "ttsmaker",
-  "voice": "700551"
+  "dialect": "الكويتية (الحضرية)",
+  "installed_at": "2026-12-31T09:43:37",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:0": {
   "source": "ttsmaker",
