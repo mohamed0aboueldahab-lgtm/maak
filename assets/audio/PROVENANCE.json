@@ -975,160 +975,277 @@
   "voice_id": "36182"
  },
  "ar-MA:0": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:1": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:10": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:11": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:12": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:13": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:14": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:15": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:16": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:17": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:18": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:19": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:2": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:20": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:21": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:22": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:23": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:24": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:25": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:26": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:27": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:28": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:29": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:3": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:30": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:31": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:32": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:33": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:34": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:35": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:36": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:37": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:38": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:4": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:5": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:6": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:7": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:8": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-MA:9": {
-  "source": "ttsmaker",
-  "voice": "700581"
+  "dialect": "المغربية (الدارجة - الدار البيضاء والرباط)",
+  "installed_at": "2027-01-02T10:01:42",
+  "source": "lahajati",
+  "voice": "بدر",
+  "voice_id": "36182"
  },
  "ar-OM:0": {
   "dialect": "العمانية (مسقط - الحضرية)",
